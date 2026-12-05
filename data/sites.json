@@ -1,0 +1,2733 @@
+[
+  {
+    "id": "nemuro-naval-radio",
+    "name": "根室市歷史與自然資料館",
+    "ja": "根室市歴史と自然の資料館",
+    "prefecture": "北海道",
+    "city": "根室市",
+    "region": "北海道",
+    "lat": 43.28872222,
+    "lng": 145.59025,
+    "type": "遺構",
+    "summary": "資料館使用的紅磚建築原是1942年建成的大湊海軍通信隊根室分遣所，戰後曾作學校。如今館內介紹根室的歷史與自然，建築本身則保存了太平洋戰爭時期軍事通信設施轉為民用的痕跡。",
+    "period": "1942–1945；戰後轉作學校與資料館",
+    "remains": "1942年海軍通信設施紅磚建築現存並改作資料館。",
+    "access": "館舍參觀依當年度開館日程；並非以二戰為唯一主題的專門館。地圖",
+    "sources": [
+      {
+        "title": "根室市：歷史與自然資料館（建物沿革）",
+        "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/index.html"
+      }
+    ],
+    "wiki": "根室市歴史と自然の資料館",
+    "wikiResolved": "根室市歴史と自然の資料館",
+    "originalCoords": [
+      43.285,
+      145.579
+    ],
+    "wikiCoords": [
+      43.28872222,
+      145.59025
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E5%B8%82%E6%AD%B4%E5%8F%B2%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/nemuro-naval-radio.jpg",
+      "alt": "根室花咲港（資料館所在地區的相關地景，非館舍外觀）",
+      "caption": "根室花咲港（資料館所在地區的相關地景，非館舍外觀）",
+      "author": "MaedaAkihiko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Nemuro_Hanasaki-Port.jpg",
+      "file": "File:Nemuro Hanasaki-Port.jpg",
+      "date": "2026-09-28",
+      "credit": "Own work",
+      "description": "Inside Hanasaki Port in Nemuro City, Hokkaido",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nemuro_Hanasaki-Port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "相關地景"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E5%B8%82%E6%AD%B4%E5%8F%B2%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "hokuyokan",
+    "name": "大湊北洋館",
+    "ja": "北洋館",
+    "prefecture": "青森縣",
+    "city": "陸奧市",
+    "region": "東北",
+    "lat": 41.25626,
+    "lng": 141.14107,
+    "type": "紀念館",
+    "summary": "北洋館利用1916年建成的海軍大湊要港部軍官社交設施，展示從舊海軍至海上自衛隊的北方海防史。館藏時段涵蓋二戰，但原建築早於二戰，敘事由現海上自衛隊提供，閱讀時宜區分建築沿革與館方展示觀點。",
+    "period": "1916年建築；1902年起的舊海軍史；1981年開館",
+    "remains": "原海軍士官社交場石造建築，現作海軍與自衛隊史料館。",
+    "access": "季節性公開；官方公告2026年度一般公開期間為4月4日至11月29日，後續開館與訓練休館依最新公告確認。",
+    "sources": [
+      {
+        "title": "海上自衛隊大湊地區隊：北洋館建築、展示與公開期間",
+        "url": "https://www.mod.go.jp/msdf/oominato/hokuyoukan.html"
+      },
+      {
+        "title": "青森縣觀光官方網站｜大湊北洋館與冬季休館",
+        "url": "https://aomori-tourism.com/spot/detail_154.html"
+      }
+    ],
+    "wiki": "北洋館",
+    "wikiResolved": "北洋館",
+    "originalCoords": [
+      41.274,
+      141.133
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/hokuyokan.jpg",
+      "alt": "北洋館外觀",
+      "caption": "北洋館外觀",
+      "author": "Kamakura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hokuyoukan_01.jpg",
+      "file": "File:Hokuyoukan 01.jpg",
+      "date": "2013-08-14 02:50:37",
+      "credit": "Own work",
+      "description": "ja:旧大湊要港部会議所 （現、北洋館）",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hokuyoukan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "status": "季節性公開"
+  },
+  {
+    "id": "aomori-peace-statue",
+    "name": "青森和平紀念像",
+    "ja": "青森平和記念像",
+    "prefecture": "青森縣",
+    "city": "青森市",
+    "region": "東北",
+    "lat": 40.827,
+    "lng": 140.746,
+    "type": "紀念地",
+    "summary": "紀念1945年7月28日青森空襲的犧牲者。其前身為市民捐資、1948年建立的和平觀音像；經移設與撤除後，1998年依原型重建為現今紀念像。它是戰後追悼與記憶傳承的地景，並非空襲原存遺物。",
+    "period": "1945年青森空襲；1948年初代、1998年重建",
+    "remains": "戰後紀念像；初代像另存於Link Station Hall青森。",
+    "access": "現像與1948年初代像的保存地點不同；請依青森市和平地圖確認位置。",
+    "sources": [
+      {
+        "title": "青森市：青森和平紀念像（2026-11-05更新）",
+        "url": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1011591.html"
+      },
+      {
+        "title": "青森市：和平地圖",
+        "url": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1006009.html"
+      }
+    ],
+    "wiki": "青森平和記念像",
+    "wikiResolved": "青森平和記念像",
+    "originalCoords": [
+      40.827,
+      140.746
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/aomori-peace-statue.jpg",
+      "alt": "1945 年青森空襲後的市區（歷史照片，非紀念像）",
+      "caption": "1945 年青森空襲後的市區（歷史照片，非紀念像）",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Aomori_after_the_1945_air_raid.jpg",
+      "file": "File:Aomori after the 1945 air raid.jpg",
+      "date": "1945",
+      "credit": "Japanese book \"Showa History of 100 million people: Occupation of Japan Vol.2\" published by Mainichi Newspapers Company.",
+      "description": "Aomori after the 1945 air raid",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aomori_after_the_1945_air_raid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "歷史照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "hanaoka",
+    "name": "花岡中國殉難烈士慰靈碑",
+    "ja": "中国殉難烈士慰霊之碑（花岡）",
+    "prefecture": "秋田縣",
+    "city": "大館市",
+    "region": "東北",
+    "lat": 40.3073,
+    "lng": 140.5549,
+    "type": "紀念地",
+    "summary": "位於花岡十瀨野公園墓地，追悼戰時遭強制帶到花岡勞動、並在惡劣待遇與鎮壓中死亡的中國人。大館市立博物館記錄了 1945 年花岡事件及戰後慰靈歷程；此碑為戰後建立，並非當年勞動設施。",
+    "period": "1945／1963 年立碑",
+    "remains": "1963 年建立的戰後慰靈碑。",
+    "access": "墓地與慰靈空間請保持安靜；紀念活動可能影響通行。",
+    "sources": [
+      {
+        "title": "大館市立博物館｜花岡事件與慰靈碑",
+        "url": "https://www.city.odate.lg.jp/museum/virtual/2f/Hanaoka_incident"
+      }
+    ],
+    "wiki": "花岡事件",
+    "tags": [
+      "強制勞動",
+      "追悼"
+    ],
+    "wikiResolved": "花岡事件",
+    "originalCoords": [
+      40.3073,
+      140.5549
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/hanaoka.jpg",
+      "alt": "花岡礦山滝之澤沉澱池空拍（相關地景，非慰靈碑本體）",
+      "caption": "花岡礦山滝之澤沉澱池空拍（相關地景，非慰靈碑本體）",
+      "author": "らんで",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hanaoka_K%C3%B4zan_k%C3%BBsatu2.jpg",
+      "file": "File:Hanaoka Kôzan kûsatu2.jpg",
+      "date": "2026-07-01 10:39:34",
+      "credit": "Own work",
+      "description": "花岡鉱山空撮2 滝ノ沢沈殿池",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hanaoka_K%C3%B4zan_k%C3%BBsatu2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "相關地景"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "tsuchizaki",
+    "name": "土崎港歷史傳承館",
+    "ja": "土崎みなと歴史伝承館",
+    "prefecture": "秋田縣",
+    "city": "秋田市",
+    "region": "東北",
+    "lat": 39.7576,
+    "lng": 140.0637,
+    "type": "紀念館",
+    "summary": "空襲展示介紹 1945 年戰爭末期的土崎空襲，並移設保存原日本石油秋田製油所受災倉庫的部分構件。館內亦展示北前船與祭典文化；展示館是戰後新設，倉庫構件則是從受災現場移來的戰爭遺物。",
+    "period": "1945",
+    "remains": "移設的被炸倉庫構件與空襲資料展示。",
+    "access": "開館與活動異動以傳承館公告為準。",
+    "sources": [
+      {
+        "title": "秋田市土崎港歷史傳承館｜展示說明",
+        "url": "https://tuchizaki.com/"
+      },
+      {
+        "title": "秋田市｜倉庫構件移設展示說明",
+        "url": "https://www.city.akita.akita.jp/city/pl/pb/koho/htm/20180105/20180105/20180105p06-07.pdf"
+      }
+    ],
+    "wiki": "土崎みなと歴史伝承館",
+    "tags": [
+      "空襲",
+      "軍需工業"
+    ],
+    "wikiResolved": "土崎港",
+    "originalCoords": [
+      39.7576,
+      140.0637
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/tsuchizaki.jpg",
+      "alt": "土崎港歷史傳承館外觀",
+      "caption": "土崎港歷史傳承館外觀",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Tsuchizaki_Minato_Port_Area_Historical_Museum_20180422a.jpg",
+      "file": "File:Exterior of Tsuchizaki Minato Port Area Historical Museum 20180422a.jpg",
+      "date": "2018-04-22 12:27:44",
+      "credit": "Own work",
+      "description": "秋田県秋田市、土崎みなと歴史伝承館。市役所旧土崎支所と土崎消防署跡地に建設され、2018年3月に開館した。土崎港曳山祭りをはじめとする地域文化と、太平洋戦争終戦前夜の土崎空襲の記憶を伝える施設である。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Exterior_of_Tsuchizaki_Minato_Port_Area_Historical_Museum_20180422a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "sendai",
+    "name": "仙台市戰災復興紀念館",
+    "ja": "仙台市戦災復興記念館",
+    "prefecture": "宮城縣",
+    "city": "仙台市",
+    "region": "東北",
+    "lat": 38.2601,
+    "lng": 140.8661,
+    "type": "紀念館",
+    "summary": "保存仙台空襲及戰後復興的資料與記錄，常設展示連結城市受災與居民重建的歷程。這是戰後建立的紀念館，並非遭空襲後原樣保存的建築；它也作為市民文化活動空間使用。",
+    "period": "1945／戰後復興",
+    "remains": "戰後紀念館、常設戰災與復興資料展示。",
+    "access": "展示室開放時間及活動安排請查管理單位。",
+    "sources": [
+      {
+        "title": "仙台市指定管理者｜仙台市戰災復興紀念館",
+        "url": "https://www.hm-sendai.jp/sisetu/sensai/index.html"
+      }
+    ],
+    "wiki": "仙台市戦災復興記念館",
+    "tags": [
+      "空襲",
+      "戰後復興"
+    ],
+    "wikiResolved": "仙台市戦災復興記念館",
+    "originalCoords": [
+      38.2601,
+      140.8661
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/sendai.jpg",
+      "alt": "仙台市戰災復興紀念館實景",
+      "caption": "仙台市戰災復興紀念館實景",
+      "author": "Sendai_City_War_Reconstruction_Memorial_Hall.JPG : 広瀬川 derivative work: 0607crp ( talk )",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sendai_City_War_Reconstruction_Memorial_Hall_cropped.jpg",
+      "file": "File:Sendai City War Reconstruction Memorial Hall cropped.jpg",
+      "date": "2010-06-12 17:17",
+      "credit": "Sendai_City_War_Reconstruction_Memorial_Hall.JPG",
+      "description": "仙台市戦災復興記念館 Sendai City WW2 Memorial Hall",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sendai_City_War_Reconstruction_Memorial_Hall_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "nagaoka-museum",
+    "name": "長岡戰災資料館",
+    "ja": "長岡戦災資料館",
+    "prefecture": "新潟縣",
+    "city": "長岡市",
+    "region": "中部",
+    "lat": 37.452,
+    "lng": 138.851,
+    "type": "紀念館",
+    "summary": "資料館保存長岡空襲的史料、遺物與體驗證言，傳承1945年城市遭受空襲的記憶。2026年遷至原互尊文庫建築，擴充展示與學習空間；目前的參觀地點並非早年位於城內町的舊館址。",
+    "period": "1945年長岡空襲；2026年移轉新館",
+    "remains": "戰災實物、照片、證言及展示；戰後建築改裝的新館。",
+    "access": "現址為長岡市坂之上町3-1-20，2026-05-29移轉重新開館。勿沿用城內町2-6-17舊址。",
+    "sources": [
+      {
+        "title": "長岡戰災資料館：現址與展示資訊",
+        "url": "https://nagaokasensai.net/"
+      },
+      {
+        "title": "長岡市：戰災資料館移轉整備事業",
+        "url": "https://www.city.nagaoka.niigata.jp/kurashi/cate12/sensai/moving.html"
+      },
+      {
+        "title": "長岡市官方媒體：2026年新館與空襲數位地圖",
+        "url": "https://na-nagaoka.jp/archives/21922"
+      }
+    ],
+    "wiki": "長岡戦災資料館",
+    "wikiResolved": "長岡戦災資料館",
+    "originalCoords": [
+      37.452,
+      138.851
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/nagaoka-museum.jpg",
+      "alt": "照片為原互尊文庫建築（改裝前），2026 年已作為戰災資料館使用。",
+      "caption": "照片為原互尊文庫建築（改裝前），2026 年已作為戰災資料館使用。",
+      "author": "Rebirth10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagaoka_City_Goson-Bunko_2021,5.jpg",
+      "file": "File:Nagaoka City Goson-Bunko 2021,5.jpg",
+      "date": "2021-05-14 09:58:40",
+      "credit": "Own work",
+      "description": "互尊文庫の施設",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nagaoka_City_Goson-Bunko_2021%2C5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "改裝前照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "naoetsu-pow",
+    "name": "直江津戰俘營遺址和平紀念公園",
+    "ja": "平和記念公園・平和記念公園展示館",
+    "prefecture": "新潟縣",
+    "city": "上越市",
+    "region": "中部",
+    "lat": 37.174,
+    "lng": 138.252,
+    "type": "紀念地",
+    "summary": "公園設於原直江津戰俘營所在地，紀念在惡劣條件下死亡的戰俘，並呈現戰後日澳交流與和解的歷程。戰俘營曾收容來自澳洲等國的軍人，今日保留的是戰後紀念公園與展示館，而非完整原營舍。",
+    "period": "二戰時期直江津戰俘營；1995年公園整備、2000年展示館開設",
+    "remains": "原戰俘營地點上的戰後公園、和平友好像與展示館。",
+    "access": "上越市川原町8-9；展示館平時上鎖，官方說明可依門前指示請附近管理者開門，團體導覽需先聯絡。",
+    "sources": [
+      {
+        "title": "上越市：和平紀念公園展示館及直江津戰俘營歷史",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/kyousei/heiwa-shisetsu.html"
+      }
+    ],
+    "wiki": "直江津捕虜収容所",
+    "wikiResolved": "直江津捕虜収容所",
+    "originalCoords": [
+      37.174,
+      138.252
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/naoetsu-pow.jpg",
+      "alt": "1945 年 9 月攝於橫濱、曾被囚於直江津的獲釋戰俘（歷史照片，非公園實景）",
+      "caption": "1945 年 9 月攝於橫濱、曾被囚於直江津的獲釋戰俘（歷史照片，非公園實景）",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Naoetsu_POW_camp_flag.jpg",
+      "file": "File:Naoetsu POW camp flag.jpg",
+      "date": "1945-09",
+      "credit": "Australian War Memorial website https://www.awm.gov.au/collection/C285021",
+      "description": "According to the Australian War Memorial the caption to this photograph reads: \"Yokohama, Japan. September 1945. These Australian men smiling and displaying the Australian flag they are so proud of were amongst 231 prisoners of war (POWs) released and brought into Yokohama in the middle of the night. The lateness of the hour did not stop them from demonstrating their joy at release. The flag was made and sown by hand from pieces of coloured parachutes used to drop supplies to them while still in camp. All these men were members of 8th Division. They were captured in Singapore and Malaya three and a half years ago. They had been in Naoetsu prison camp ever since.\"",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Naoetsu_POW_camp_flag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "歷史照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "matsushiro-zozan",
+    "name": "松代象山地下壕",
+    "ja": "松代象山地下壕",
+    "prefecture": "長野縣",
+    "city": "長野市",
+    "region": "中部",
+    "lat": 36.5436,
+    "lng": 138.203,
+    "type": "遺構",
+    "summary": "1944年11月至1945年8月，日本軍為將大本營與政府機關移至內陸而開鑿松代地下壕，計畫未完成。象山壕部分區段現已公開，是觀察戰爭末期本土決戰準備，以及建設中勞工動員問題的重要遺址。",
+    "period": "1944-11-11–1945-08-15",
+    "remains": "松代地下壕群的象山區段，一部分隧道公開。",
+    "access": "需戴安全帽，依官方公告參觀。已公告2027-02-24至03-12因安全工程臨時休壕。",
+    "sources": [
+      {
+        "title": "長野市：松代象山地下壕的介紹與參觀公告",
+        "url": "https://www.city.nagano.nagano.jp/n150800/kanko/p002594.html"
+      }
+    ],
+    "wiki": "松代大本営跡",
+    "wikiResolved": "松代大本営跡",
+    "originalCoords": [
+      36.5436,
+      138.203
+    ],
+    "wikiCoords": [
+      36.54580556,
+      138.20394444
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/matsushiro-zozan.jpg",
+      "alt": "松代象山地下壕實景",
+      "caption": "松代象山地下壕實景",
+      "author": "Thirteen-fri",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Matsushiro-Zozan-chikago.jpg",
+      "file": "File:Matsushiro-Zozan-chikago.jpg",
+      "date": "2013-09-02 13:49:18",
+      "credit": "Own work",
+      "description": "松代大本営跡のうち、一般無料公開されている松代象山地下壕の入り口。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Matsushiro-Zozan-chikago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "mugonkan",
+    "name": "無言館",
+    "ja": "無言館",
+    "prefecture": "長野縣",
+    "city": "上田市",
+    "region": "中部",
+    "lat": 36.345417,
+    "lng": 138.200028,
+    "type": "紀念館",
+    "summary": "這座戰後成立的美術館保存、展示戰歿畫學生留下的畫作及相關資料。透過未能完成的藝術人生，理解戰爭對個人與文化造成的損失；館舍屬戰後追悼設施，並非二戰時期的原存軍事建築。",
+    "period": "二戰戰歿者遺作；1997年開館",
+    "remains": "戰歿畫學生遺作及資料；戰後興建的展示館。",
+    "access": "依館方最新開館公告參觀。作品本身的著作權須逐件確認，不可直接把館內藝術作品照片視為自由授權。",
+    "sources": [
+      {
+        "title": "戰歿畫學生慰靈美術館無言館：展示館介紹",
+        "url": "https://mugonkan.jp/galleries/"
+      },
+      {
+        "title": "無言館：交通與開館資訊",
+        "url": "https://mugonkan.jp/"
+      }
+    ],
+    "wiki": "無言館",
+    "wikiResolved": "無言館",
+    "originalCoords": [
+      36.345417,
+      138.200028
+    ],
+    "wikiCoords": [
+      36.345417,
+      138.200028
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E7%84%A1%E8%A8%80%E9%A4%A8",
+    "photo": {
+      "src": "./images/mugonkan.jpg",
+      "alt": "無言館實景",
+      "caption": "無言館實景",
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:260828_Mugonkan_Ueda_Nagano_pref_Japan01o.JPG",
+      "file": "File:260828 Mugonkan Ueda Nagano pref Japan01o.JPG",
+      "date": "2026-08-28",
+      "credit": "Own work",
+      "description": "Mugonkan in Ueda, Nagano prefecture , Japan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/260828_Mugonkan_Ueda_Nagano_pref_Japan01o.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E7%84%A1%E8%A8%80%E9%A4%A8"
+  },
+  {
+    "id": "tsukuba-naval-air",
+    "name": "筑波海軍航空隊紀念館",
+    "ja": "筑波海軍航空隊記念館",
+    "prefecture": "茨城縣",
+    "city": "笠間市",
+    "region": "關東",
+    "lat": 36.33273,
+    "lng": 140.31036,
+    "type": "遺構",
+    "summary": "原筑波海軍航空隊司令部廳舍保存至今，並與展示館共同介紹航空隊及地方戰史。此地曾從事飛行訓練，戰爭末期也與特攻隊編成相關；保存的舊廳舍可讓人具體理解軍事組織留下的空間痕跡。",
+    "period": "1938年司令部廳舍；1945年航空隊解散",
+    "remains": "舊司令部廳舍現存；另有戰後建築改裝的展示館。",
+    "access": "位置為笠間市旭町654。舊司令部與展示館建造年代不同，不宜都稱為二戰原物。",
+    "sources": [
+      {
+        "title": "笠間市：筑波海軍航空隊紀念館設置與管理條例",
+        "url": "https://www.city.kasama.lg.jp/reiki/reiki_honbun/r358RG00001370.html?id=j8"
+      },
+      {
+        "title": "茨城縣：舊筑波海軍航空隊司令部廳舍",
+        "url": "https://www.ibarakiguide.jp/spot.php?code=930&mode=detail"
+      }
+    ],
+    "wiki": "筑波海軍航空隊",
+    "wikiResolved": "筑波海軍航空隊",
+    "originalCoords": [
+      36.324,
+      140.307
+    ],
+    "wikiCoords": [
+      36.32796111,
+      140.31638889
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/tsukuba-naval-air.jpg",
+      "alt": "筑波海軍航空隊舊司令部廳舍",
+      "caption": "筑波海軍航空隊舊司令部廳舍",
+      "author": "小石川人晃",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Former_Tsukuba_Navy_Air_Corps_Command_Office_Building_(Kasama_City,_Ibaraki_Prefecture)_01.jpg",
+      "file": "File:Former Tsukuba Navy Air Corps Command Office Building (Kasama City, Ibaraki Prefecture) 01.jpg",
+      "date": "2022-04-07 11:31:16",
+      "credit": "Own work",
+      "description": "旧筑波海軍航空隊司令部庁舎（茨城県笠間市）",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Former_Tsukuba_Navy_Air_Corps_Command_Office_Building_%28Kasama_City%2C_Ibaraki_Prefecture%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "fukui-history-museum",
+    "name": "福井市立鄉土歷史博物館",
+    "ja": "福井市立郷土歴史博物館",
+    "prefecture": "福井縣",
+    "city": "福井市",
+    "region": "中部",
+    "lat": 36.06831667,
+    "lng": 136.22289722,
+    "type": "紀念館",
+    "summary": "博物館的常設展示將福井近代發展、1945年空襲與1948年地震及復興相連，並以影像呈現空襲經驗。這是綜合地方歷史博物館中的戰災展示，現館位於寶永地區，並非戰後初建於足羽山的原館。",
+    "period": "1945年福井空襲；1953年創館、2004年移轉現址",
+    "remains": "綜合歷史博物館中的戰災與復興常設展示。",
+    "access": "現址福井市寶永3-12-1；請勿與福井縣立歷史博物館、足羽山自然史博物館混淆。",
+    "sources": [
+      {
+        "title": "福井市：鄉土歷史博物館展示案內",
+        "url": "https://www.city.fukui.lg.jp/kankou/bunka/rekisi/p024678.html"
+      },
+      {
+        "title": "福井市：鄉土歷史博物館沿革",
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/p004399.html"
+      }
+    ],
+    "wiki": "福井市立郷土歴史博物館",
+    "wikiResolved": "福井市立郷土歴史博物館",
+    "originalCoords": [
+      36.069,
+      136.223
+    ],
+    "wikiCoords": [
+      36.06831667,
+      136.22289722
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "photo": {
+      "src": "./images/fukui-history-museum.jpg",
+      "alt": "福井市立鄉土歷史博物館實景",
+      "caption": "福井市立鄉土歷史博物館實景",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukui_City_History_Museum01nt3200.jpg",
+      "file": "File:Fukui City History Museum01nt3200.jpg",
+      "date": "2008-11-02",
+      "credit": "Own work",
+      "description": "Fukui City History Museum , Fukui , Fukui prefecture , Japan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Fukui_City_History_Museum01nt3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  },
+  {
+    "id": "yokaren",
+    "name": "予科練和平紀念館",
+    "ja": "予科練平和記念館",
+    "prefecture": "茨城縣",
+    "city": "阿見町",
+    "region": "關東",
+    "lat": 36.04558333,
+    "lng": 140.22347222,
+    "type": "紀念館",
+    "summary": "紀念館鄰近原土浦海軍航空隊所在地，以入隊、訓練、戰局惡化與特攻等主題，介紹海軍飛行預科練習生的生活與命運。這是戰後新設的展示設施，須與鄰近陸上自衛隊內的雄翔館區分。",
+    "period": "海軍予科練至1945年；2010年開館",
+    "remains": "戰後紀念館及史料展示，鄰接原土浦海軍航空隊區域。",
+    "access": "紀念館與雄翔館是不同設施，參觀規定分別確認。",
+    "sources": [
+      {
+        "title": "予科練和平紀念館：樓層與展示構成",
+        "url": "https://www.yokaren-heiwa.jp/03floor_guide/index.html"
+      },
+      {
+        "title": "予科練和平紀念館：常見問題",
+        "url": "https://www.yokaren-heiwa.jp/04guide/05qa.html"
+      }
+    ],
+    "wiki": "予科練平和記念館",
+    "wikiResolved": "予科練平和記念館",
+    "originalCoords": [
+      36.045583,
+      140.223472
+    ],
+    "wikiCoords": [
+      36.04558333,
+      140.22347222
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E4%BA%88%E7%A7%91%E7%B7%B4%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E9%A4%A8",
+    "photo": {
+      "src": "./images/yokaren.jpg",
+      "alt": "予科練和平紀念館實景",
+      "caption": "予科練和平紀念館實景",
+      "author": "Abasaa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Yokaren_Peace_Memorial_Museum.JPG",
+      "file": "File:Yokaren Peace Memorial Museum.JPG",
+      "date": "2012-10-21",
+      "credit": "Own work",
+      "description": "Yokaren Peace Memorial Museum",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Yokaren_Peace_Memorial_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E4%BA%88%E7%A7%91%E7%B7%B4%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E9%A4%A8"
+  },
+  {
+    "id": "saitama",
+    "name": "埼玉縣平和資料館",
+    "ja": "埼玉県平和資料館",
+    "prefecture": "埼玉縣",
+    "city": "東松山市",
+    "region": "關東",
+    "lat": 35.998611,
+    "lng": 139.365634,
+    "type": "紀念館",
+    "summary": "透過戰時生活用品、影像與證言，介紹戰爭對埼玉居民生活的影響。這是戰後設立的和平學習設施，並非戰時遺留建築；館方以戰爭體驗的傳承為核心。現有長期休館公告，出發前必須確認是否恢復開放。",
+    "period": "1931–1945／戰後傳承",
+    "remains": "1993 年開館的展示設施與戰爭資料收藏。",
+    "access": "館方公告自 2026-08-31 起長期休館；重新開館日期請查官網。",
+    "sources": [
+      {
+        "title": "埼玉縣平和資料館｜沿革與長期休館公告",
+        "url": "https://www.saitama-peacemuseum.com/"
+      },
+      {
+        "title": "埼玉縣｜埼玉和平博物館",
+        "url": "https://www.pref.saitama.lg.jp/a0301/heiwa/index.html"
+      }
+    ],
+    "wiki": "埼玉県平和資料館",
+    "tags": [
+      "平民生活",
+      "空襲"
+    ],
+    "status": "長期休館",
+    "wikiResolved": "埼玉県平和資料館",
+    "originalCoords": [
+      36.0003,
+      139.3542
+    ],
+    "wikiCoords": [
+      35.998611,
+      139.365634
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B9%B3%E5%92%8C%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/saitama.jpg",
+      "alt": "埼玉縣平和資料館實景",
+      "caption": "埼玉縣平和資料館實景",
+      "author": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Higashimatsuyama_Peace_Museum_Of_Saitama_1.JPG",
+      "file": "File:Higashimatsuyama Peace Museum Of Saitama 1.JPG",
+      "date": "2012-11-04",
+      "credit": "Own work",
+      "description": "The Peace Museum of Saitama in Higashimatsuyama City, Saitama Prefecture, Japan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Higashimatsuyama_Peace_Museum_Of_Saitama_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B9%B3%E5%92%8C%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "hitachi",
+    "name": "舊日立航空機變電所",
+    "ja": "旧日立航空機株式会社変電所",
+    "prefecture": "東京都",
+    "city": "東大和市",
+    "region": "關東",
+    "lat": 35.73533333,
+    "lng": 139.42127778,
+    "type": "遺構",
+    "summary": "1938 年興建、供應軍用航空引擎工廠電力的變電所。1945 年遭到空襲，外牆至今保留機槍掃射與炸彈碎片造成的彈痕；工廠建物多已消失，這座原址保存的建築成為多摩地區軍需生產與空襲的見證。",
+    "period": "1938–1945",
+    "remains": "原址保存的鋼筋混凝土變電所與彈痕。",
+    "access": "館內有指定開放日；參觀前請查東大和市公告。",
+    "sources": [
+      {
+        "title": "東大和市｜戰災建造物與保存沿革",
+        "url": "https://www.city.higashiyamato.lg.jp/bunkasports/museum/1006099/1006102.html"
+      }
+    ],
+    "wiki": "旧日立航空機立川工場変電所",
+    "tags": [
+      "空襲",
+      "軍需工業"
+    ],
+    "wikiResolved": "旧日立航空機立川工場変電所",
+    "originalCoords": [
+      35.7329,
+      139.4175
+    ],
+    "wikiCoords": [
+      35.73533333,
+      139.42127778
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%97%A5%E7%AB%8B%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%AB%8B%E5%B7%9D%E5%B7%A5%E5%A0%B4%E5%A4%89%E9%9B%BB%E6%89%80",
+    "photo": {
+      "src": "./images/hitachi.jpg",
+      "alt": "舊日立航空機變電所實景",
+      "caption": "舊日立航空機變電所實景",
+      "author": "DS80s",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hitachi_plane_Tachikawa_transformer_substation_No5.jpg",
+      "file": "File:Hitachi plane Tachikawa transformer substation No5.jpg",
+      "date": "2007-11-08",
+      "credit": "DS80s file",
+      "description": "Hitachi plane Tachikawa transformer substation 旧日立航空機立川変電所 ｢東大和市指定史跡｣ 東京都東大和市桜が丘2-106-2",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hitachi_plane_Tachikawa_transformer_substation_No5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%97%A5%E7%AB%8B%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%AB%8B%E5%B7%9D%E5%B7%A5%E5%A0%B4%E5%A4%89%E9%9B%BB%E6%89%80"
+  },
+  {
+    "id": "tokyo-ireido",
+    "name": "東京都慰靈堂",
+    "ja": "東京都慰霊堂",
+    "prefecture": "東京都",
+    "city": "墨田區",
+    "region": "關東",
+    "lat": 35.69908333,
+    "lng": 139.79605556,
+    "type": "紀念地",
+    "summary": "位於橫網町公園的慰靈堂原為關東大震災死者而設，後來也安奉1945年東京空襲犧牲者的遺骨。今日是震災與戰災的追悼場所；其二戰關聯在於戰後納骨與慰靈，不能把堂宇創建誤寫為因東京大空襲而起。",
+    "period": "1930年創建；戰後納骨追悼1945年空襲犧牲者",
+    "remains": "慰靈堂、納骨與追悼設施；橫網町公園內的紀念空間。",
+    "access": "宗教性追悼場所，依設施規則安靜參觀。",
+    "sources": [
+      {
+        "title": "東京都觀光官方網站GO TOKYO：東京都慰靈堂",
+        "url": "https://www.gotokyo.org/jp/spot/358/index.html"
+      }
+    ],
+    "wiki": "東京都慰霊堂",
+    "wikiResolved": "東京都慰霊堂",
+    "originalCoords": [
+      35.699083,
+      139.796056
+    ],
+    "wikiCoords": [
+      35.69908333,
+      139.79605556
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%85%B0%E9%9C%8A%E5%A0%82",
+    "photo": {
+      "src": "./images/tokyo-ireido.jpg",
+      "alt": "東京都慰靈堂實景",
+      "caption": "東京都慰靈堂實景",
+      "author": "Lcsschiller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Memorial_Hall.jpg",
+      "file": "File:Tokyo Memorial Hall.jpg",
+      "date": "2019-03-22 02:42:48",
+      "credit": "Own work",
+      "description": "Tokyo Metropolitan Memorial Hall in Yokoamichō Park, Sumida",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tokyo_Memorial_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%85%B0%E9%9C%8A%E5%A0%82"
+  },
+  {
+    "id": "showakan",
+    "name": "昭和館",
+    "ja": "昭和館",
+    "prefecture": "東京都",
+    "city": "千代田區",
+    "region": "關東",
+    "lat": 35.6954,
+    "lng": 139.7513,
+    "type": "紀念館",
+    "summary": "國立昭和館以戰時與戰後的國民生活為主題，保存生活用品、照片、影像及口述資料，讓訪客從日常經驗理解戰爭與戰後復原。館舍為戰後成立的展示設施，並非二戰原存遺構。",
+    "period": "約1935–1955年的戰中戰後生活；1999年開館",
+    "remains": "戰時與戰後生活的實物、照片、影像及圖書資料。",
+    "access": "常設展示可能因資料交換而休室，請查官方公告。",
+    "sources": [
+      {
+        "title": "昭和館：設立目的與概況",
+        "url": "https://www.showakan.go.jp/about/"
+      },
+      {
+        "title": "昭和館：官方網站",
+        "url": "https://www.showakan.go.jp/"
+      }
+    ],
+    "wiki": "昭和館",
+    "wikiResolved": "昭和館",
+    "originalCoords": [
+      35.6954,
+      139.7513
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/showakan.jpg",
+      "alt": "昭和館實景",
+      "caption": "昭和館實景",
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Showa_kan.jpg",
+      "file": "File:Showa kan.jpg",
+      "date": "2007-05-08 17:29",
+      "credit": "Own work",
+      "description": "Showa-kan, at Kudanshita Tokyo Japan, design by Kiyonori Kikutake in 1999.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Showa_kan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "tokyo-raids-center",
+    "name": "東京大空襲與戰災資料中心",
+    "ja": "東京大空襲・戦災資料センター",
+    "prefecture": "東京都",
+    "city": "江東區",
+    "region": "關東",
+    "lat": 35.68169444,
+    "lng": 139.82227778,
+    "type": "紀念館",
+    "summary": "資料中心保存東京空襲的資料與市民證言，介紹空襲對平民生活造成的災難，並持續辦理戰爭體驗傳承與研究活動。這是戰後設立的史料展示機構，並非1945年空襲後留下的原存建築。",
+    "period": "1945年東京空襲；2002年開館",
+    "remains": "戰災資料、實物與證言；戰後設立的資料中心。",
+    "access": "東京都江東區北砂1-5-4；講話室可能因活動貸切，依館方公告確認。",
+    "sources": [
+      {
+        "title": "東京大空襲與戰災資料中心：官方網站與最新參觀資訊",
+        "url": "https://tokyo-sensai.net/"
+      }
+    ],
+    "wiki": "東京大空襲・戦災資料センター",
+    "wikiResolved": "東京大空襲・戦災資料センター",
+    "originalCoords": [
+      35.679,
+      139.815
+    ],
+    "wikiCoords": [
+      35.68169444,
+      139.82227778
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%A4%A7%E7%A9%BA%E8%A5%B2%E3%83%BB%E6%88%A6%E7%81%BD%E8%B3%87%E6%96%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "photo": {
+      "src": "./images/tokyo-raids-center.jpg",
+      "alt": "東京大空襲與戰災資料中心實景",
+      "caption": "東京大空襲與戰災資料中心實景",
+      "author": "Nick-D",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Center_of_the_Tokyo_Raids_and_War_Damage_in_January_2019.jpg",
+      "file": "File:Exterior of the Center of the Tokyo Raids and War Damage in January 2019.jpg",
+      "date": "Taken on 30 January 2019, 13:46:09",
+      "credit": "Own work",
+      "description": "The xxterior of the Center of the Tokyo Raids and War Damage",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Exterior_of_the_Center_of_the_Tokyo_Raids_and_War_Damage_in_January_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%A4%A7%E7%A9%BA%E8%A5%B2%E3%83%BB%E6%88%A6%E7%81%BD%E8%B3%87%E6%96%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+  },
+  {
+    "id": "shiraitodai-aircraft-shelter",
+    "name": "白糸台掩體壕",
+    "ja": "旧陸軍調布飛行場白糸台掩体壕",
+    "prefecture": "東京都",
+    "city": "府中市",
+    "region": "關東",
+    "lat": 35.665,
+    "lng": 139.51,
+    "type": "遺構",
+    "summary": "1944年為保護調布飛行場的戰鬥機而建的混凝土掩體壕，今日位於住宅區內，由府中市保存為史跡。它見證空襲加劇後軍用機的分散隱蔽措施；一般參觀應從外側觀看，內部僅在特別公開等安排下開放。",
+    "period": "1944–1945",
+    "remains": "原陸軍調布飛行場混凝土飛機掩體壕現存。",
+    "access": "府中市白糸台2丁目17番地。常態不開放內部，特別公開日期需查當年公告。",
+    "sources": [
+      {
+        "title": "府中市：白糸台掩體壕歷史與特別公開說明",
+        "url": "https://www.city.fuchu.tokyo.jp/event/bunka/ShiraitodaiEntaigoExhibition.html"
+      },
+      {
+        "title": "府中市：指定文化財名錄",
+        "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunka/fuchucity_siteibunkazai.html"
+      }
+    ],
+    "wiki": "白糸台掩体壕",
+    "wikiResolved": "白糸台掩体壕",
+    "originalCoords": [
+      35.665,
+      139.51
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/shiraitodai-aircraft-shelter.jpg",
+      "alt": "白糸台掩體壕",
+      "caption": "白糸台掩體壕",
+      "author": "Kirin7739",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E7%B3%B8%E5%8F%B0%E6%8E%A9%E4%BD%93%E5%A3%95.jpg",
+      "file": "File:白糸台掩体壕.jpg",
+      "date": "2022-04-09 13:17:33",
+      "credit": "Own work",
+      "description": "旧陸軍調布飛行場白糸台掩体壕",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%E7%99%BD%E7%B3%B8%E5%8F%B0%E6%8E%A9%E4%BD%93%E5%A3%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "noborito",
+    "name": "明治大學登戶研究所資料館",
+    "ja": "明治大学平和教育登戸研究所資料館",
+    "prefecture": "神奈川縣",
+    "city": "川崎市",
+    "region": "關東",
+    "lat": 35.611525,
+    "lng": 139.547219,
+    "type": "遺構",
+    "summary": "資料館保存並利用舊陸軍登戶研究所的研究建築，介紹秘密戰與相關兵器、資材開發。館方將偽鈔、毒物等研究涉及的人道與倫理問題列為反思重點，是理解日本軍加害面向與科學戰時動員的重要場所。",
+    "period": "1937–1945年登戶研究所；2010年資料館開館",
+    "remains": "原研究設施建築改作資料館，校園尚存相關遺跡。",
+    "access": "位於明治大學生田校區，依資料館開館日及校園規則參觀。",
+    "sources": [
+      {
+        "title": "明治大學：登戶研究所資料館設立宗旨",
+        "url": "https://www.meiji.ac.jp/noborito/mean/index.html"
+      },
+      {
+        "title": "明治大學：登戶研究所的歷史",
+        "url": "https://www.meiji.ac.jp/noborito/about/index.html"
+      }
+    ],
+    "wiki": "登戸研究所",
+    "wikiResolved": "登戸研究所",
+    "originalCoords": [
+      35.613,
+      139.548
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/noborito.jpg",
+      "alt": "原登戶研究所建築，現為明治大學資料館",
+      "caption": "原登戶研究所建築，現為明治大學資料館",
+      "author": "KQuhen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Noborito_Laboratory_01_Museum.jpg",
+      "file": "File:Noborito Laboratory 01 Museum.jpg",
+      "date": "2018-06-22 14:31:24",
+      "credit": "Own work",
+      "description": "The Noborito Laboratory Museum for Education in Peace at Meiji University, Kawasaki, Kanagawa Prefecture, Japan.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Noborito_Laboratory_01_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "hiyoshi-tunnels",
+    "name": "日吉台地下壕",
+    "ja": "日吉台地下壕",
+    "prefecture": "神奈川縣",
+    "city": "橫濱市",
+    "region": "關東",
+    "lat": 35.54819444,
+    "lng": 139.65044444,
+    "type": "遺構",
+    "summary": "1944年，海軍連合艦隊司令部移入慶應義塾日吉校區，並在地下開鑿指揮用壕。地下壕群仍有部分留存，記錄教育空間被納入戰爭機制的歷史；可參訪的連合艦隊司令部壕須依指定導覽方式進入。",
+    "period": "1944–1945",
+    "remains": "原連合艦隊司令部地下壕部分現存。",
+    "access": "非自由開放景點。須事前申請並由指定案內人帶領，遵守年齡、保險與安全規定；不可自行進入。",
+    "sources": [
+      {
+        "title": "慶應義塾：終戰80年與日吉校區的戰爭遺跡",
+        "url": "https://www.keio.ac.jp/ja/keiotimes/2025_8/"
+      },
+      {
+        "title": "慶應義塾：日吉台地下壕的傳承與見學",
+        "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/20250806-1/"
+      }
+    ],
+    "wiki": "日吉台地下壕",
+    "wikiResolved": "日吉台地下壕",
+    "originalCoords": [
+      35.55,
+      139.65
+    ],
+    "wikiCoords": [
+      35.54819444,
+      139.65044444
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%89%E5%8F%B0%E5%9C%B0%E4%B8%8B%E5%A3%95",
+    "photo": {
+      "src": "./images/hiyoshi-tunnels.jpg",
+      "alt": "日吉台地下壕入口（2009 年影像，入口管理方式請查現行規定）",
+      "caption": "日吉台地下壕入口（2009 年影像，入口管理方式請查現行規定）",
+      "author": "2009.5日本国内で 塾生 ( talk )が撮影。",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E4%B8%8B%E5%A3%95%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",
+      "file": "File:地下壕入り口.jpg",
+      "date": "2009.5日本国内で 塾生 ( talk )が撮影。",
+      "credit": "2009.5日本国内で 塾生 ( talk )が撮影。",
+      "description": "2009.5日本国内で 塾生 ( talk )が撮影。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E5%9C%B0%E4%B8%8B%E5%A3%95%E5%85%A5%E3%82%8A%E5%8F%A3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "status": "需預約",
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%89%E5%8F%B0%E5%9C%B0%E4%B8%8B%E5%A3%95"
+  },
+  {
+    "id": "maizuru-repatriation",
+    "name": "舞鶴引揚紀念館",
+    "ja": "舞鶴引揚記念館",
+    "prefecture": "京都府",
+    "city": "舞鶴市",
+    "region": "近畿",
+    "lat": 35.5095,
+    "lng": 135.39666667,
+    "type": "紀念館",
+    "summary": "以文書、衣物與證言介紹二戰結束後的海外遣返及西伯利亞拘留。舞鶴自1945年10月起迎接遣返者，相關工作延續13年。1988年設館，館藏部分文獻2015年列入世界記憶名錄，屬戰後記憶地景。",
+    "period": "1945至1958年遣返；1988年設館",
+    "remains": "戰後紀念館、拘留與遣返史料。",
+    "access": "位於引揚紀念公園，與赤磚公園為不同地點。",
+    "sources": [
+      {
+        "title": "舞鶴引揚紀念館：館舍與歷史",
+        "url": "https://www.m-hikiage-museum.jp/about-us.html"
+      }
+    ],
+    "wiki": "舞鶴引揚記念館",
+    "wikiResolved": "舞鶴引揚記念館",
+    "originalCoords": [
+      35.5095,
+      135.3967
+    ],
+    "wikiCoords": [
+      35.5095,
+      135.39666667
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%BC%95%E6%8F%9A%E8%A8%98%E5%BF%B5%E9%A4%A8",
+    "photo": {
+      "src": "./images/maizuru-repatriation.jpg",
+      "alt": "舞鶴引揚紀念館實景",
+      "caption": "舞鶴引揚紀念館實景",
+      "author": "ぱむ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hikiage051012.jpg",
+      "file": "File:Hikiage051012.jpg",
+      "date": "2005-10-12",
+      "credit": "Self-photographed",
+      "description": "ja:2005年 ja:10月12日 、 ぱむ 自身のよる撮影のもの。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Hikiage051012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%BC%95%E6%8F%9A%E8%A8%98%E5%BF%B5%E9%A4%A8"
+  },
+  {
+    "id": "maizuru-brick",
+    "name": "舞鶴紅磚倉庫群",
+    "ja": "舞鶴赤れんがパーク",
+    "prefecture": "京都府",
+    "city": "舞鶴市",
+    "region": "近畿",
+    "lat": 35.4758,
+    "lng": 135.3864,
+    "type": "遺構",
+    "summary": "明治至大正年間興建的舊海軍軍需倉庫群，持續見證軍港舞鶴至二戰的後勤體系。現有八棟列為重要文化財，部分轉為博物館和交流空間。建物早於二戰，應理解為戰時沿用的海軍設施，而非戰爭末期新建。",
+    "period": "1900至1921年間陸續興建；二戰期間沿用",
+    "remains": "原有紅磚軍需倉庫及運搬通路。",
+    "access": "1至5號棟公開活用；6號棟2025年度起修復，6至8號棟內部非一般開放區。",
+    "sources": [
+      {
+        "title": "舞鶴紅磚公園：歷史與各棟用途",
+        "url": "https://akarenga-park.com/about/"
+      },
+      {
+        "title": "舞鶴市：6號棟修復現況（2026年10月）",
+        "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000015156.html"
+      }
+    ],
+    "wiki": "舞鶴赤レンガ倉庫群",
+    "wikiResolved": "舞鶴赤レンガ倉庫群",
+    "originalCoords": [
+      35.4758,
+      135.3864
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/maizuru-brick.jpg",
+      "alt": "舞鶴紅磚倉庫群實景",
+      "caption": "舞鶴紅磚倉庫群實景",
+      "author": "Sea of Japan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_brick_warehouse.jpg",
+      "file": "File:Red brick warehouse.jpg",
+      "date": "2005-05-05",
+      "credit": "Own work",
+      "description": "舞鶴赤れんが倉庫群。2005年5月5日、 ja:User:Sea of Japan による撮影。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Red_brick_warehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "mobara-aircraft-shelter",
+    "name": "茂原海軍航空基地掩體壕",
+    "ja": "茂原海軍航空基地掩体壕（茂原市管理）",
+    "prefecture": "千葉縣",
+    "city": "茂原市",
+    "region": "關東",
+    "lat": 35.449365,
+    "lng": 140.312651,
+    "type": "遺構",
+    "summary": "太平洋戰爭時期，茂原海軍航空基地北側建造用於隱藏、保護飛機的掩體壕，施工也動員學生與附近居民。市管理的一座混凝土掩體壕現仍保存，可觀察空襲威脅下飛機疏散防護設施的形制。",
+    "period": "太平洋戰爭時期（1941–1945）",
+    "remains": "原基地周邊的混凝土飛機掩體壕，市管理者位於本小轡。",
+    "access": "選點為市管理掩體壕：茂原市本小轡1108番地1（觀光資料也記1108-2）。附近其他掩體壕可能在私有地，勿擅入；無停車場。",
+    "sources": [
+      {
+        "title": "茂原市：掩體壕",
+        "url": "https://www.city.mobara.chiba.jp/promotion/0000000088.html"
+      },
+      {
+        "title": "千葉縣官方觀光網站：掩體壕的歷史與位置",
+        "url": "https://maruchiba.jp/spot/detail_10290.html"
+      }
+    ],
+    "wiki": "茂原海軍航空隊",
+    "wikiResolved": "茂原海軍航空隊",
+    "originalCoords": [
+      35.452,
+      140.314
+    ],
+    "coordinateNote": "依茂原市觀光協會官方地圖定位；非入口導航點",
+    "coordinateSource": "https://www.mobara-kankou.com/search/history/155.html",
+    "photo": {
+      "src": "./images/photo-reference.svg",
+      "kind": "官方照片連結",
+      "alt": "茂原掩體壕實景照片請見官方來源（本頁未轉載）",
+      "caption": "尚未取得實景照片轉載授權；請開啟茂原市觀光協會官方頁面查看照片。",
+      "author": "茂原市觀光協會（僅提供原頁連結）",
+      "license": "未轉載官方照片",
+      "licenseUrl": "https://www.mobara-kankou.com/search/history/155.html",
+      "page": "https://www.mobara-kankou.com/search/history/155.html",
+      "date": ""
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://www.mobara-kankou.com/search/history/155.html"
+  },
+  {
+    "id": "nagoya",
+    "name": "愛知・名古屋戰爭資料館",
+    "ja": "愛知・名古屋 戦争に関する資料館",
+    "prefecture": "愛知縣",
+    "city": "名古屋市",
+    "region": "中部",
+    "lat": 35.17746,
+    "lng": 136.9078,
+    "type": "紀念館",
+    "summary": "以居民捐贈的實物與地域史為主軸，展示名古屋空襲、軍隊生活、戰時日常及戰後復興。館舍位於愛知縣廳大津橋分室；這個戰後展示空間用於保存地方戰爭經驗，不能把展品全部視為原址遺物。",
+    "period": "1931–1945／戰後傳承",
+    "remains": "實物資料、地方空襲與戰後生活展示。",
+    "access": "開館日與展覽異動請查官方開館日曆。",
+    "sources": [
+      {
+        "title": "愛知縣｜愛知・名古屋戰爭資料館展示與位置",
+        "url": "https://www.pref.aichi.jp/kenmin-soumu/chosakai/"
+      }
+    ],
+    "wiki": "愛知・名古屋 戦争に関する資料館",
+    "tags": [
+      "空襲",
+      "平民生活"
+    ],
+    "wikiResolved": "愛知・名古屋 戦争に関する資料館",
+    "originalCoords": [
+      35.1788,
+      136.9067
+    ],
+    "coordinateNote": "依官方展示館地址與地圖交叉比對的概略位置；非入口導航點",
+    "photo": {
+      "src": "./images/nagoya.jpg",
+      "alt": "愛知・名古屋戰爭資料館實景",
+      "caption": "愛知・名古屋戰爭資料館實景",
+      "author": "Evelyn-rose",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Aichi-Prefectural-Office-Otsubashi-Branch-4.jpg",
+      "file": "File:Aichi-Prefectural-Office-Otsubashi-Branch-4.jpg",
+      "date": "22 September 2019, 11:38:41",
+      "credit": "Own work",
+      "description": "愛知・名古屋 戦争に関する資料館（名古屋市中区三の丸三丁目）",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Aichi-Prefectural-Office-Otsubashi-Branch-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "coordinateSource": "https://www.pref.aichi.jp/kenmin-soumu/chosakai/"
+  },
+  {
+    "id": "akayama-tunnels",
+    "name": "赤山地下壕遺址",
+    "ja": "館山海軍航空隊赤山地下壕跡",
+    "prefecture": "千葉縣",
+    "city": "館山市",
+    "region": "關東",
+    "lat": 34.98175,
+    "lng": 139.84166667,
+    "type": "遺構",
+    "summary": "館山海軍航空隊留下全長約1.6公里的地下壕，官方依多名施工參與者證言，認為1944年以後開工，至戰爭結束仍未完成。壕內曾配置發電、工作與醫療等設施，是戰爭末期基地地下化的實例。",
+    "period": "1944年以後–1945年，工程未完成",
+    "remains": "地下壕及內部設施痕跡現存；館山市指定史跡。",
+    "access": "暫停入壕：2025-11-06見學路線發生局部崩落，館山市2026-10-09公告仍休壕，重開時間未定。",
+    "sources": [
+      {
+        "title": "館山市：赤山地下壕指定史跡說明",
+        "url": "https://www.city.tateyama.chiba.jp/syougaigaku/page004278.html"
+      },
+      {
+        "title": "館山市：赤山地下壕臨時休壕公告",
+        "url": "https://www.city.tateyama.chiba.jp/syougaigaku/page001892.html"
+      }
+    ],
+    "wiki": "赤山地下壕跡",
+    "wikiResolved": "赤山地下壕跡",
+    "originalCoords": [
+      34.974,
+      139.848
+    ],
+    "wikiCoords": [
+      34.98175,
+      139.84166667
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B1%B1%E5%9C%B0%E4%B8%8B%E5%A3%95%E8%B7%A1",
+    "photo": {
+      "src": "./images/akayama-tunnels.jpg",
+      "alt": "赤山地下壕遺址實景",
+      "caption": "赤山地下壕遺址實景",
+      "author": "photo: Qurren ( talk ) Taken with Canon PowerShot G9 X",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Akayama_Underground_Tunnels_1.jpg",
+      "file": "File:Akayama Underground Tunnels 1.jpg",
+      "date": "2017-09-03",
+      "credit": "Own work",
+      "description": "Akayama Underground Tunnels ( Tateyama, Chiba ).",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Akayama_Underground_Tunnels_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "status": "暫停入壕",
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B1%B1%E5%9C%B0%E4%B8%8B%E5%A3%95%E8%B7%A1"
+  },
+  {
+    "id": "shizuoka",
+    "name": "靜岡和平資料中心",
+    "ja": "静岡平和資料センター",
+    "prefecture": "靜岡縣",
+    "city": "靜岡市",
+    "region": "中部",
+    "lat": 34.974882,
+    "lng": 138.388878,
+    "type": "紀念館",
+    "summary": "保存並介紹靜岡、清水空襲的記錄，透過實物、照片與地方居民的戰爭經驗，呈現城市遭受轟炸及戰時生活的變化。這是戰後的資料展示據點；館舍本身不作為戰時防空建築認定。",
+    "period": "1944–1945／戰後傳承",
+    "remains": "戰後設置的資料展示空間、空襲記錄與證言。",
+    "access": "展覽與團體參訪安排請查中心公告。",
+    "sources": [
+      {
+        "title": "靜岡和平資料中心｜靜岡與清水空襲",
+        "url": "https://shizuoka-heiwa.jp/?page_id=9"
+      },
+      {
+        "title": "靜岡和平資料中心｜官方網站",
+        "url": "https://shizuoka-heiwa.jp/"
+      },
+      {
+        "title": "靜岡和平資料中心｜現址與參觀方式",
+        "url": "https://shizuoka-heiwa.jp/?page_id=19"
+      }
+    ],
+    "wiki": "静岡平和資料センター",
+    "tags": [
+      "空襲",
+      "平民生活"
+    ],
+    "wikiResolved": "静岡平和資料センター",
+    "originalCoords": [
+      34.9768,
+      138.3824
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/shizuoka.jpg",
+      "alt": "1945 年空襲後的靜岡市區（歷史照片，非今日資料中心館舍）",
+      "caption": "1945 年空襲後的靜岡市區（歷史照片，非今日資料中心館舍）",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Shizuoka_after_the_1945_air_raid.JPG",
+      "file": "File:Shizuoka after the 1945 air raid.JPG",
+      "date": "1945",
+      "credit": "Japanese book \"Showa History of 100 million people: Occupation of Japan Vol.2\" published by Mainichi Newspapers Company.",
+      "description": "Shizuoka after the 1945 air raid",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Shizuoka_after_the_1945_air_raid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "歷史照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "uzurano",
+    "name": "鶉野飛行場跡與 sora かさい",
+    "ja": "鶉野飛行場跡・soraかさい",
+    "prefecture": "兵庫縣",
+    "city": "加西市",
+    "region": "近畿",
+    "lat": 34.8934,
+    "lng": 134.8692,
+    "type": "遺構",
+    "summary": "1943年設置的姬路海軍航空隊飛行場，保留混凝土跑道與附近防空壕等遺構。2022年設立的soraかさい介紹基地與地方歷史，其中紫電改和九七式艦上攻擊機是實物大模型，須與原有跑道區分。",
+    "period": "1943至1945年",
+    "remains": "原跑道與周邊戰爭遺構；戰後展示館與模型。",
+    "access": "部分防空壕採導覽或另購票；歷史展示區禁止拍攝，請依 soraかさい 現行規定參觀。",
+    "sources": [
+      {
+        "title": "加西市：鶉野飛行場跡跑道",
+        "url": "https://www.city.kasai.hyogo.jp/site/uzurano/"
+      },
+      {
+        "title": "soraかさい官方網站：遺構、模型與參觀規定",
+        "url": "https://www.sorakasai.jp/"
+      }
+    ],
+    "wiki": "鶉野飛行場",
+    "wikiResolved": "鶉野飛行場",
+    "originalCoords": [
+      34.8934,
+      134.8692
+    ],
+    "wikiCoords": [
+      34.89069444,
+      134.86630556
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/uzurano.jpg",
+      "alt": "鶉野飛行場跡與 sora かさい實景",
+      "caption": "鶉野飛行場跡與 sora かさい實景",
+      "author": "Chen4",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Uzurano.jpg",
+      "file": "File:Uzurano.jpg",
+      "date": "2009-01-20",
+      "credit": "私が撮影しました",
+      "description": "兵庫県加西市にある旧海軍の鶉野飛行場の滑走路跡。現在は陸上自衛隊の管轄である。滑走路中ほどを道路が横断し近隣は戦後開拓地として入植した民家、工場などが立ち並ぶため航空機の離着陸は不可能な状況となっている。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Uzurano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "toyokawa-arsenal-park",
+    "name": "豐川海軍工廠和平公園",
+    "ja": "豊川海軍工廠平和公園",
+    "prefecture": "愛知縣",
+    "city": "豐川市",
+    "region": "中部",
+    "lat": 34.84,
+    "lng": 137.375,
+    "type": "遺構",
+    "summary": "豐川海軍工廠於1939年開廠，1945年8月7日遭受大規模空襲。原址一部分整為和平公園，保留第一火藥庫、第三信管置場等原建築與防空壕痕跡，並設和平交流館，介紹軍需生產、戰災與人的經驗。",
+    "period": "1939–1945年海軍工廠；2018年和平公園開園",
+    "remains": "舊第一火藥庫、舊第三信管置場、街路燈與防空壕跡等。",
+    "access": "保存建築內部依官方開放或導覽安排；園區外工廠地帶不可任意進入。",
+    "sources": [
+      {
+        "title": "豐川市：和平公園保存設施",
+        "url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/shogaigakushu/5/11655.html"
+      },
+      {
+        "title": "豐川市：和平公園與海軍工廠導覽",
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/5/index.html"
+      },
+      {
+        "title": "愛知縣：已指定戰爭遺跡調查（豐川海軍工廠）",
+        "url": "https://www.pref.aichi.jp/uploaded/attachment/607662.pdf"
+      }
+    ],
+    "wiki": "豊川海軍工廠",
+    "wikiResolved": "豊川海軍工廠",
+    "originalCoords": [
+      34.84,
+      137.375
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/toyokawa-arsenal-park.jpg",
+      "alt": "豐川海軍工廠和平公園內的和平交流館（戰後設施）",
+      "caption": "豐川海軍工廠和平公園內的和平交流館（戰後設施）",
+      "author": "Mulatake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%8A%E5%B7%9D%E6%B5%B7%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92%E3%81%AB%E3%81%82%E3%82%8B%E8%B1%8A%E5%B7%9D%E5%B8%82%E5%B9%B3%E5%92%8C%E4%BA%A4%E6%B5%81%E9%A4%A8.jpg",
+      "file": "File:豊川海軍工廠平和公園にある豊川市平和交流館.jpg",
+      "date": "2021-01-08 10:07:53",
+      "credit": "Own work",
+      "description": "豊川海軍工廠平和公園にある豊川市平和交流館です。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E8%B1%8A%E5%B7%9D%E6%B5%B7%E8%BB%8D%E5%B7%A5%E5%BB%A0%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92%E3%81%AB%E3%81%82%E3%82%8B%E8%B1%8A%E5%B7%9D%E5%B8%82%E5%B9%B3%E5%92%8C%E4%BA%A4%E6%B5%81%E9%A4%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "himeji",
+    "name": "姬路市和平資料館",
+    "ja": "姫路市平和資料館",
+    "prefecture": "兵庫縣",
+    "city": "姬路市",
+    "region": "近畿",
+    "lat": 34.82188889,
+    "lng": 134.67413889,
+    "type": "紀念館",
+    "summary": "位於手柄山和平公園，以空襲的歷史為重點，保存姬路受災的資料、文書與影像。館方將戰災體驗的傳承、和平教育及研究列為設立目的；它是戰後設置的資料館，並不是戰時軍事遺構。",
+    "period": "1945／戰後傳承",
+    "remains": "戰後資料館與空襲相關館藏。",
+    "access": "開館與展覽資訊以姬路市公告為準。",
+    "sources": [
+      {
+        "title": "姬路市｜和平資料館設立目的與利用說明",
+        "url": "https://www.city.himeji.lg.jp/kanko/0000006614.html"
+      }
+    ],
+    "wiki": "姫路市平和資料館",
+    "tags": [
+      "空襲",
+      "平民生活"
+    ],
+    "wikiResolved": "姫路市平和資料館",
+    "originalCoords": [
+      34.8153,
+      134.675
+    ],
+    "wikiCoords": [
+      34.82188889,
+      134.67413889
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E5%B9%B3%E5%92%8C%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/himeji.jpg",
+      "alt": "姬路市和平資料館實景",
+      "caption": "姬路市和平資料館實景",
+      "author": "Terumasa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Himeji-peace-museum.jpg",
+      "file": "File:Himeji-peace-museum.jpg",
+      "date": "2012-08-26",
+      "credit": "Own work",
+      "description": "兵庫県姫路市にある姫路市平和資料館。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Himeji-peace-museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E5%B9%B3%E5%92%8C%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "hamamatsu-reconstruction",
+    "name": "濱松復興紀念館",
+    "ja": "浜松復興記念館",
+    "prefecture": "靜岡縣",
+    "city": "濱松市",
+    "region": "中部",
+    "lat": 34.705,
+    "lng": 137.727,
+    "type": "紀念館",
+    "summary": "濱松在太平洋戰爭中遭受空襲與艦砲射擊，市區嚴重受損。紀念館於1988年成立，保存戰災復興工程、市民生活與街區變遷的記錄，將城市空間重建與個人的戰爭經驗放在一起閱讀。",
+    "period": "1945年戰災；1988年開館",
+    "remains": "戰後紀念館，展示空襲、城市復興與市民生活資料。",
+    "access": "依濱松市最新公告參觀；無專用停車場。",
+    "sources": [
+      {
+        "title": "濱松市：濱松復興紀念館",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/c-machi/culture_art/hukkoukinen/index.html"
+      }
+    ],
+    "wiki": "浜松復興記念館",
+    "wikiResolved": "浜松復興記念館",
+    "originalCoords": [
+      34.705,
+      137.727
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/hamamatsu-reconstruction.jpg",
+      "alt": "濱松復興紀念館",
+      "caption": "濱松復興紀念館",
+      "author": "Abasaa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Postwar_Memorial_Hall.JPG",
+      "file": "File:Hamamatsu Postwar Memorial Hall.JPG",
+      "date": "2014-12-21",
+      "credit": "Own work",
+      "description": "Hamamatsu Postwar Memorial Hall",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hamamatsu_Postwar_Memorial_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "peace-osaka",
+    "name": "大阪國際和平中心",
+    "ja": "大阪国際平和センター（ピースおおさか）",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "lat": 34.6817,
+    "lng": 135.53,
+    "type": "紀念館",
+    "summary": "位於大阪城公園的和平資料館，以大阪空襲和居民戰爭經驗為展示主軸，透過照片、被彈物品與證言介紹1945年的城市破壞。館舍為戰後設施；展示中的再現場景與原始文物應分別閱讀。",
+    "period": "1945年大阪空襲",
+    "remains": "戰後資料館、空襲文物與證言。",
+    "access": "展覽、休館及學校團體預約依館方。",
+    "sources": [
+      {
+        "title": "大阪國際和平中心：二樓常設展示",
+        "url": "https://www.peace-osaka.or.jp/museum/exhibition_2/"
+      },
+      {
+        "title": "大阪國際和平中心：館內導覽",
+        "url": "https://www.peace-osaka.or.jp/museum/"
+      }
+    ],
+    "wiki": "大阪国際平和センター",
+    "wikiResolved": "大阪国際平和センター",
+    "originalCoords": [
+      34.6802,
+      135.5329
+    ],
+    "wikiCoords": [
+      34.6817,
+      135.53
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9B%BD%E9%9A%9B%E5%B9%B3%E5%92%8C%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "photo": {
+      "src": "./images/peace-osaka.jpg",
+      "alt": "大阪國際和平中心實景",
+      "caption": "大阪國際和平中心實景",
+      "author": "Bittercup",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peace-osaka.jpg",
+      "file": "File:Peace-osaka.jpg",
+      "date": "2011-09-04",
+      "credit": "Own work",
+      "description": "ピースおおさか大阪国際平和センター",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Peace-osaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9B%BD%E9%9A%9B%E5%B9%B3%E5%92%8C%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC"
+  },
+  {
+    "id": "genbaku-dome",
+    "name": "原爆圓頂館",
+    "ja": "原爆ドーム",
+    "prefecture": "廣島縣",
+    "city": "廣島市",
+    "region": "中國",
+    "lat": 34.39555556,
+    "lng": 132.45361111,
+    "type": "遺構",
+    "summary": "原為廣島縣產業獎勵館，1945年8月6日遭原子彈爆炸破壞，中央圓頂與部分結構留存。現以保存後的廢墟傳達核武造成的災難，1996年列入世界遺產。它是被爆遺構，並非完整保存的戰前建築。",
+    "period": "1945年8月6日",
+    "remains": "被爆建築殘骸；經保存工程維護。",
+    "access": "以外圍步道觀察，遺構內部不開放。",
+    "sources": [
+      {
+        "title": "UNESCO：Hiroshima Peace Memorial (Genbaku Dome)",
+        "url": "https://whc.unesco.org/en/list/775/"
+      }
+    ],
+    "wiki": "原爆ドーム",
+    "wikiResolved": "原爆ドーム",
+    "originalCoords": [
+      34.3955,
+      132.4536
+    ],
+    "wikiCoords": [
+      34.39555556,
+      132.45361111
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
+    "photo": {
+      "src": "./images/genbaku-dome.jpg",
+      "alt": "原爆圓頂館實景",
+      "caption": "原爆圓頂館實景",
+      "author": "Oilstreet",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
+      "file": "File:Genbaku Dome04-r.JPG",
+      "date": "2013-12-12",
+      "credit": "Own work",
+      "description": "Genbaku Dome ( 原爆ドーム ), Hiroshima , Hiroshima prefecture , Japan",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Genbaku_Dome04-r.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0"
+  },
+  {
+    "id": "fukuromachi",
+    "name": "袋町小學和平資料館",
+    "ja": "袋町小学校平和資料館",
+    "prefecture": "廣島縣",
+    "city": "廣島市",
+    "region": "中國",
+    "lat": 34.39175,
+    "lng": 132.45877778,
+    "type": "遺構",
+    "summary": "距爆心地約460公尺的校舍於1945年被炸毀、燒損，殘存部分曾作為避難與救護場所。2002年保存西校舍一部分設館，展示尋人留言等被爆資料，呈現居民在災後尋找親友的經驗。",
+    "period": "1945年8月6日；2002年設館",
+    "remains": "西校舍局部、內壁尋人留言等。",
+    "access": "仍與學校相鄰，依資料館入口及校方規定參觀。",
+    "sources": [
+      {
+        "title": "廣島市：袋町小學和平資料館（袋町國民學校）",
+        "url": "https://www.city.hiroshima.lg.jp/atomicbomb-peace/fukko/1021101/1026920/1026921/1020869.html"
+      }
+    ],
+    "wiki": "袋町小学校平和資料館",
+    "wikiResolved": "広島市立袋町小学校",
+    "originalCoords": [
+      34.3903,
+      132.4595
+    ],
+    "wikiCoords": [
+      34.39175,
+      132.45877778
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%AB%8B%E8%A2%8B%E7%94%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+    "photo": {
+      "src": "./images/fukuromachi.jpg",
+      "alt": "袋町小學和平資料館實景",
+      "caption": "袋町小學和平資料館實景",
+      "author": "Taisyo",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fukuromachi_Elementary_School_01.JPG",
+      "file": "File:Fukuromachi Elementary School 01.JPG",
+      "date": "2010-03-14",
+      "credit": "photo taken by Taisyo",
+      "description": "広島市立袋町小学校",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Fukuromachi_Elementary_School_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%AB%8B%E8%A2%8B%E7%94%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1"
+  },
+  {
+    "id": "hiroshima-museum",
+    "name": "廣島和平紀念資料館",
+    "ja": "広島平和記念資料館",
+    "prefecture": "廣島縣",
+    "city": "廣島市",
+    "region": "中國",
+    "lat": 34.39147222,
+    "lng": 132.45305556,
+    "type": "紀念館",
+    "summary": "1955年開館，透過被爆者遺物、照片與證言介紹廣島原爆及核武的人道影響。館舍位於和平紀念公園，是戰後設立的資料館；展覽與附近的原爆圓頂館共同提供理解1945年8月6日的入口。",
+    "period": "1945年8月6日；1955年開館",
+    "remains": "戰後紀念館與被爆實物資料。",
+    "access": "開館時段與入館安排以館方最新公告為準。",
+    "sources": [
+      {
+        "title": "廣島市：廣島和平紀念資料館介紹",
+        "url": "https://www.city.hiroshima.lg.jp/faq/atomicbomb-peace/1001613/1002380.html"
+      },
+      {
+        "title": "廣島和平紀念資料館官方網站",
+        "url": "https://hpmmuseum.jp/"
+      }
+    ],
+    "wiki": "広島平和記念資料館",
+    "wikiResolved": "広島平和記念資料館",
+    "originalCoords": [
+      34.3915,
+      132.4531
+    ],
+    "wikiCoords": [
+      34.39147222,
+      132.45305556
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/hiroshima-museum.jpg",
+      "alt": "廣島和平紀念資料館實景",
+      "caption": "廣島和平紀念資料館實景",
+      "author": "Taisyo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_2008_01.JPG",
+      "file": "File:Hiroshima Peace Memorial Museum 2008 01.JPG",
+      "date": "2008-05-25",
+      "credit": "photo taken by Taisyo",
+      "description": "Hiroshima Peace Memorial Museum( ja:広島平和記念資料館 )",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hiroshima_Peace_Memorial_Museum_2008_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "takamatsu-peace",
+    "name": "高松市和平紀念館",
+    "ja": "高松市平和記念館",
+    "prefecture": "香川縣",
+    "city": "高松市",
+    "region": "四國",
+    "lat": 34.34006,
+    "lng": 134.05964,
+    "type": "紀念館",
+    "summary": "設於高松未來館五樓，介紹戰前及戰時的高松、1945年高松空襲、終戰與戰後復興，並展示市民捐贈的戰爭遺物。2016年於現址開館，屬戰後紀念及教育設施，並非空襲時留存的原建築。",
+    "period": "1945年高松空襲；2016年現館開館",
+    "remains": "戰後資料館、戰爭遺物與照片。",
+    "access": "位於たかまつミライエ五樓，標記為館舍概略位置；開放依市方最新公告。",
+    "sources": [
+      {
+        "title": "高松市官方：高松市和平紀念館",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/jinken/keihatsu/heiwa/"
+      },
+      {
+        "title": "高松未來館：五樓和平紀念館展示內容",
+        "url": "https://takamatsu-miraie.com/facility/5f.php"
+      }
+    ],
+    "wiki": "たかまつミライエ",
+    "wikiResolved": "高松市こども未来館",
+    "originalCoords": [
+      34.3361,
+      134.0597
+    ],
+    "wikiCoords": [
+      34.34006,
+      134.05964
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%B8%82%E3%81%93%E3%81%A9%E3%82%82%E6%9C%AA%E6%9D%A5%E9%A4%A8",
+    "photo": {
+      "src": "./images/takamatsu-peace.jpg",
+      "alt": "1945 年 7 月 4 日高松空襲（歷史照片，非紀念館館舍）",
+      "caption": "1945 年 7 月 4 日高松空襲（歷史照片，非紀念館館舍）",
+      "author": "US Army Air Forces",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Firebombing_of_Takamatsu.jpg",
+      "file": "File:Firebombing of Takamatsu.jpg",
+      "date": "1945-07-04",
+      "credit": "Library of Congress",
+      "description": "Takamatsu burns under B-29 firebomb assault.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Firebombing_of_Takamatsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "歷史照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%B8%82%E3%81%93%E3%81%A9%E3%82%82%E6%9C%AA%E6%9D%A5%E9%A4%A8"
+  },
+  {
+    "id": "yamato-museum",
+    "name": "吳市海事歷史科學館・大和博物館",
+    "ja": "呉市海事歴史科学館（大和ミュージアム）",
+    "prefecture": "廣島縣",
+    "city": "吳市",
+    "region": "中國",
+    "lat": 34.24113611,
+    "lng": 132.55580556,
+    "type": "紀念館",
+    "summary": "2005年開館，介紹海軍工廠城市吳的歷史、造船技術與戰爭。館內的大和號為十分之一比例模型，不能當作戰艦原物。2025年起全面休館改裝，吳市資料證實已於2026年4月23日重新開館。",
+    "period": "二戰時期的吳與戰艦大和；2005年開館",
+    "remains": "戰後博物館；模型與歷史實物分別展示。",
+    "access": "已於2026年4月23日重新開館；臨時休館與展示請查館方。",
+    "sources": [
+      {
+        "title": "吳市：大和博物館改裝工程完成篇",
+        "url": "https://www.city.kure.lg.jp/project-story/saiyou/project-story02-finish.html"
+      },
+      {
+        "title": "吳市2026年6月市政簡訊：4月23日重新開館",
+        "url": "https://www.city.kure.lg.jp/uploaded/attachment/111152.pdf"
+      }
+    ],
+    "wiki": "大和ミュージアム",
+    "wikiResolved": "呉市海事歴史科学館",
+    "originalCoords": [
+      34.2413,
+      132.5553
+    ],
+    "wikiCoords": [
+      34.24113611,
+      132.55580556
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+    "photo": {
+      "src": "./images/yamato-museum.jpg",
+      "alt": "吳市海事歷史科學館・大和博物館實景",
+      "caption": "吳市海事歷史科學館・大和博物館實景",
+      "author": "Yoshio Kohara",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio_(10).jpg",
+      "file": "File:大和ミュージアム - panoramio (10).jpg",
+      "date": "Taken on 29 November 2014",
+      "credit": "https://web.archive.org/web/20161101203058/http://www.panoramio.com/photo/116590299",
+      "description": "大和ミュージアム",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8"
+  },
+  {
+    "id": "matsuyama-entai",
+    "name": "松山南吉田掩體壕",
+    "ja": "松山市指定文化財 掩体壕",
+    "prefecture": "愛媛縣",
+    "city": "松山市",
+    "region": "四國",
+    "lat": 33.826028,
+    "lng": 132.712823,
+    "type": "遺構",
+    "summary": "松山海軍航空基地於1943年設立後興建的飛機掩體之一，戰後曾作農業倉庫，因此留存較完整的雙拱形混凝土結構。南吉田現存三基之中，此基於2018年指定為市文化財，2020年起外部公開。",
+    "period": "1943至1945年",
+    "remains": "原有有蓋掩體；保存修復後公開。",
+    "access": "外部可參觀；進入內部或申請導覽須聯絡松山市。",
+    "sources": [
+      {
+        "title": "松山市官方：掩體壕一基（2026年10月更新）",
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/shi/entaigo.html"
+      }
+    ],
+    "wiki": "松山海軍航空隊",
+    "wikiResolved": "松山海軍航空隊",
+    "originalCoords": [
+      33.826,
+      132.7128
+    ],
+    "wikiCoords": [
+      33.82753333,
+      132.70416389
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/matsuyama-entai.jpg",
+      "alt": "松山市指定文化財的南吉田掩體壕（現地指示牌與官方照片交叉比對）",
+      "caption": "松山市指定文化財的南吉田掩體壕（現地指示牌與官方照片交叉比對）",
+      "author": "CT-May",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Bunker_20240515_(1).jpg",
+      "file": "File:Bunker 20240515 (1).jpg",
+      "date": "2024-05-15",
+      "credit": "Own work",
+      "description": "掩体壕（松山市南吉田町）",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bunker_20240515_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "usa-entai",
+    "name": "城井一號掩體壕",
+    "ja": "城井1号掩体壕",
+    "prefecture": "大分縣",
+    "city": "宇佐市",
+    "region": "九州",
+    "lat": 33.549,
+    "lng": 131.3399,
+    "type": "遺構",
+    "summary": "舊宇佐海軍航空隊用以保護軍機免受空襲的混凝土掩體，1995年指定為市史跡並整備為公園。內部展示打撈的零戰引擎與螺旋槳。宇佐航空隊兼具訓練、特攻及空襲受害歷史，遺構是理解基地運作的線索。",
+    "period": "1939至1945年宇佐海軍航空隊",
+    "remains": "原有混凝土有蓋掩體；周邊史跡公園。",
+    "access": "公園參觀；勿將市內其他現存掩體視為全部皆可自由入內。",
+    "sources": [
+      {
+        "title": "宇佐市：市內戰爭遺構",
+        "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/2/2157.html"
+      },
+      {
+        "title": "宇佐市和平博物館：城井一號掩體壕",
+        "url": "https://fieldmuseum-usa.jp/spots/detail/7e38d85e-4052-4162-831b-37c1decc1c52"
+      }
+    ],
+    "wiki": "宇佐海軍航空隊",
+    "wikiResolved": "宇佐海軍航空隊",
+    "originalCoords": [
+      33.549,
+      131.3399
+    ],
+    "wikiCoords": [
+      33.54895833,
+      131.34285278
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/usa-entai.jpg",
+      "alt": "城井一號掩體壕正面",
+      "caption": "城井一號掩體壕正面",
+      "author": "Polamjag",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%9F%8E%E4%BA%951%E5%8F%B7%E6%8E%A9%E4%BD%93%E5%A3%95-%E6%AD%A3%E9%9D%A2%E3%82%A2%E3%83%83%E3%83%97.JPG",
+      "file": "File:城井1号掩体壕-正面アップ.JPG",
+      "date": "2012-01-02",
+      "credit": "Own work",
+      "description": "城井1号掩体壕、正面アップ気味で撮影しました。中に何があるのかだいたいわかります。",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E5%9F%8E%E4%BA%951%E5%8F%B7%E6%8E%A9%E4%BD%93%E5%A3%95-%E6%AD%A3%E9%9D%A2%E3%82%A2%E3%83%83%E3%83%97.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "maehama-entai",
+    "name": "前濱掩體群",
+    "ja": "前浜掩体群",
+    "prefecture": "高知縣",
+    "city": "南國市",
+    "region": "四國",
+    "lat": 33.53986389,
+    "lng": 133.66159722,
+    "type": "遺構",
+    "summary": "高知海軍航空隊基地於二戰末期建造的飛機掩體，現有七基分布在高知機場南方農田，五號整備為公園。其中仍有機銃掃射痕跡，可從原有混凝土結構觀察空襲下的航空基地防護方式。",
+    "period": "1944至1945年",
+    "remains": "七基原有混凝土掩體。",
+    "access": "分散於農田與道路旁；請依公開路線，勿進入私人土地。標記為一號掩體附近。",
+    "sources": [
+      {
+        "title": "南國市觀光協會：前濱掩體群與各掩體說明",
+        "url": "https://www.nankoku-kankou.jp/life/dtl.php?hdnKey=504"
+      },
+      {
+        "title": "高知縣官方觀光：前濱掩體群",
+        "url": "https://lb2.kochi-tabi.jp/search_spot_sightseeing.html?id=1139"
+      }
+    ],
+    "wiki": "前浜掩体群",
+    "wikiResolved": "前浜掩体群",
+    "originalCoords": [
+      33.5399,
+      133.6616
+    ],
+    "wikiCoords": [
+      33.53986389,
+      133.66159722
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%B5%9C%E6%8E%A9%E4%BD%93%E7%BE%A4",
+    "photo": {
+      "src": "./images/maehama-entai.jpg",
+      "alt": "前濱掩體群實景",
+      "caption": "前濱掩體群實景",
+      "author": "r18 INO (PACHIMO)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%8E%A9%E4%BD%93%E5%A3%95_-_panoramio_(5).jpg",
+      "file": "File:掩体壕 - panoramio (5).jpg",
+      "date": "Taken on 16 January 2014",
+      "credit": "https://web.archive.org/web/20161030071022/http://www.panoramio.com/photo/101879948",
+      "description": "掩体壕",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E6%8E%A9%E4%BD%93%E5%A3%95_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%B5%9C%E6%8E%A9%E4%BD%93%E7%BE%A4"
+  },
+  {
+    "id": "tachiarai",
+    "name": "筑前町立大刀洗和平紀念館",
+    "ja": "筑前町立大刀洗平和記念館",
+    "prefecture": "福岡縣",
+    "city": "筑前町",
+    "region": "九州",
+    "lat": 33.41233333,
+    "lng": 130.61952778,
+    "type": "紀念館",
+    "summary": "在舊大刀洗飛行場相關區域介紹航空基地、1945年空襲與戰時生活，保存零戰三二型等資料。館內震電屬實物大模型，需與現存航空機區分；展示亦能看見女性、兒童與被動員者的戰爭生活。",
+    "period": "二戰期間大刀洗飛行場與1945年空襲",
+    "remains": "戰後紀念館；航空實物、遺物與模型。",
+    "access": "位於甘木鐵道太刀洗站附近；展示與休館資訊請查館方。",
+    "sources": [
+      {
+        "title": "大刀洗和平紀念館：設館宗旨與歷史",
+        "url": "https://tachiarai-heiwa.jp/info/"
+      },
+      {
+        "title": "館方：展示與2026年戰時生活企劃展",
+        "url": "https://tachiarai-heiwa.jp/schedule/"
+      },
+      {
+        "title": "館方：館內導覽手冊",
+        "url": "https://tachiarai-heiwa.jp/wp-content/themes/tachiarai/pdf/pamphlet/kannaimap.pdf"
+      }
+    ],
+    "wiki": "筑前町立大刀洗平和記念館",
+    "wikiResolved": "筑前町立大刀洗平和記念館",
+    "originalCoords": [
+      33.4127,
+      130.6088
+    ],
+    "wikiCoords": [
+      33.41233333,
+      130.61952778
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%89%8D%E7%94%BA%E7%AB%8B%E5%A4%A7%E5%88%80%E6%B4%97%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E9%A4%A8",
+    "photo": {
+      "src": "./images/tachiarai.jpg",
+      "alt": "筑前町立大刀洗和平紀念館實景",
+      "caption": "筑前町立大刀洗和平紀念館實景",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chikuzen_Town_Tachiarai_Peace_Memorial_Museum_20180421-3.jpg",
+      "file": "File:Chikuzen Town Tachiarai Peace Memorial Museum 20180421-3.jpg",
+      "date": "2018-04-21 14:17:49",
+      "credit": "Own work",
+      "description": "筑前町立大刀洗平和記念館。右側は新館",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Chikuzen_Town_Tachiarai_Peace_Memorial_Museum_20180421-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%89%8D%E7%94%BA%E7%AB%8B%E5%A4%A7%E5%88%80%E6%B4%97%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E9%A4%A8"
+  },
+  {
+    "id": "hario",
+    "name": "針尾送信所",
+    "ja": "旧佐世保無線電信所（針尾送信所）",
+    "prefecture": "長崎縣",
+    "city": "佐世保市",
+    "region": "九州",
+    "lat": 33.06651389,
+    "lng": 129.75133611,
+    "type": "遺構",
+    "summary": "舊日本海軍於1922年完成的長波無線電設施，留存三座大型混凝土塔、電信室等，2013年指定為國家重要文化財。它呈現延續至二戰的海軍通信體系；開戰暗號由此發出的說法不宜當成已證實史實。",
+    "period": "1922年竣工；二戰期間使用",
+    "remains": "三座無線塔、電信室、油庫及相關設施。",
+    "access": "設有參觀時段；團體與導覽依保存會預約規定，部分區域禁止進入。",
+    "sources": [
+      {
+        "title": "佐世保市：國重要文化財針尾送信所設施",
+        "url": "https://www.city.sasebo.lg.jp/keizai/kankou/nihonisan/chinjyufu_hariosousinsyo-sougou.html"
+      },
+      {
+        "title": "佐世保市：針尾送信所參觀注意事項",
+        "url": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/kengaku.html"
+      }
+    ],
+    "wiki": "針尾送信所",
+    "wikiResolved": "針尾送信所",
+    "originalCoords": [
+      33.0668,
+      129.7514
+    ],
+    "wikiCoords": [
+      33.06651389,
+      129.75133611
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E9%87%9D%E5%B0%BE%E9%80%81%E4%BF%A1%E6%89%80",
+    "photo": {
+      "src": "./images/hario.jpg",
+      "alt": "針尾送信所實景",
+      "caption": "針尾送信所實景",
+      "author": "ringo134",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hario_Radio_Tower_-_Oct_2,_2008.jpg",
+      "file": "File:Hario Radio Tower - Oct 2, 2008.jpg",
+      "date": "2008-10-02 14:08:31",
+      "credit": "https://www.flickr.com/photos/gnr/2972029780/",
+      "description": "Hario-Radio Towers are in the group of Radio Transmission facilities constructed by Imperial Japanese Navy in 1922. Three towers, 136m tall reinforced concrete buildings, are said to have been constructed with state of the art technology in those days. It took 4 years and cost 1.55 million yen, equivalent to 25 billion yen now, to complete these facilities. They are one of the most valuable modernization heritages in Japan, and designated as National Important Cultural Property. The spectacular view of 3 towers is really tremendous! Let’s visit and feel it. Address: 382 Naka-machi, Hario, Sasebo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hario_Radio_Tower_-_Oct_2%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E9%87%9D%E5%B0%BE%E9%80%81%E4%BF%A1%E6%89%80"
+  },
+  {
+    "id": "urakami-wall",
+    "name": "浦上天主堂遺壁",
+    "ja": "浦上天主堂遺壁",
+    "prefecture": "長崎縣",
+    "city": "長崎市",
+    "region": "九州",
+    "lat": 32.77352,
+    "lng": 129.8628,
+    "type": "遺構",
+    "summary": "舊浦上天主堂於1945年原爆中倒塌，南側殘壁的一部分後來移至原爆落下中心地公園保存，仍可觀察石柱因爆風產生的錯位。此處是移築遺壁，與1959年重建的浦上教會主體是不同地點。",
+    "period": "1945年8月9日",
+    "remains": "移築保存的原天主堂南側殘壁。",
+    "access": "位於原爆落下中心地公園；地圖標記為遺壁概略位置，非現教會。",
+    "sources": [
+      {
+        "title": "長崎市《ナガジン》：舊浦上天主堂遺壁",
+        "url": "https://www.city.nagasaki.lg.jp/nagazine/hakken07032/index1.html"
+      },
+      {
+        "title": "長崎市官方觀光：浦上教會與重建歷史",
+        "url": "https://www.at-nagasaki.jp/spot/122"
+      },
+      {
+        "title": "長崎市｜被爆遺跡地圖（記載南側殘壁移築）",
+        "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/47552.pdf"
+      }
+    ],
+    "wiki": "浦上天主堂",
+    "wikiResolved": "カトリック浦上教会",
+    "originalCoords": [
+      32.7737,
+      129.8634
+    ],
+    "wikiCoords": [
+      32.776155,
+      129.868387
+    ],
+    "coordinateNote": "依現地照片拍攝位置或官方地圖交叉比對的概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/urakami-wall.jpg",
+      "alt": "爆心地公園移築保存的浦上天主堂殘壁",
+      "caption": "爆心地公園移築保存的浦上天主堂殘壁",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_hypocenter_ruins-1.jpg",
+      "file": "File:20190202 Nagasaki hypocenter ruins-1.jpg",
+      "date": "2019-02-02 11:55:28",
+      "credit": "Own work",
+      "description": "Ruins of a building near the Nagasaki bombing hypocenter.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/20190202_Nagasaki_hypocenter_ruins-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "nagasaki-museum",
+    "name": "長崎原爆資料館",
+    "ja": "長崎原爆資料館",
+    "prefecture": "長崎縣",
+    "city": "長崎市",
+    "region": "九州",
+    "lat": 32.77265278,
+    "lng": 129.86451389,
+    "type": "紀念館",
+    "summary": "以被爆實物、照片與影像介紹1945年8月9日長崎原爆，以及投彈前的城市和核武問題。館中浦上天主堂側壁的展示是再現造型，須與戶外留存的真實遺構區別；現館為戰後紀念設施。",
+    "period": "1945年8月9日",
+    "remains": "戰後資料館；被爆原物及再現展示。",
+    "access": "2026年11月25日至2027年3月C區部分休止；2027年1月起B、D區亦預定局部施工。出發前查最新公告。",
+    "sources": [
+      {
+        "title": "長崎原爆資料館：常設展示",
+        "url": "https://nabmuseum.jp/genbaku/tenji/"
+      },
+      {
+        "title": "館方：展示更新與部分公開休止公告（2026年11月）",
+        "url": "https://nabmuseum.jp/oshirase/exhibition/"
+      }
+    ],
+    "wiki": "長崎原爆資料館",
+    "wikiResolved": "長崎原爆資料館",
+    "originalCoords": [
+      32.7726,
+      129.8646
+    ],
+    "wikiCoords": [
+      32.77265278,
+      129.86451389
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/nagasaki-museum.jpg",
+      "alt": "長崎原爆資料館實景",
+      "caption": "長崎原爆資料館實景",
+      "author": "Japanbird at Japanese Wikipedia ( :ja:User:海人 )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Nagasakigenbaku.jpg",
+      "file": "File:Nagasakigenbaku.jpg",
+      "date": "2006-08-30",
+      "credit": "own work by the original uploader",
+      "description": "Nagasaki Atomic Bomb Museum",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Nagasakigenbaku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "status": "部分展區施工",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%8E%9F%E7%88%86%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "bansei",
+    "name": "萬世特攻和平祈念館",
+    "ja": "万世特攻平和祈念館",
+    "prefecture": "鹿兒島縣",
+    "city": "南薩摩市",
+    "region": "九州",
+    "lat": 31.43722222,
+    "lng": 130.29527778,
+    "type": "紀念館",
+    "summary": "保存萬世飛行場相關的戰爭記憶與特攻隊員資料，並展示海中打撈的零式三座水上偵察機。此處為戰後建立的紀念館，參觀焦點是遺物與人的經驗，不能把館舍外觀誤認為1945年的飛行場原建築。",
+    "period": "二戰末期萬世飛行場",
+    "remains": "戰後紀念館、航空機與相關文物。",
+    "access": "所在地為南薩摩市加世田高橋1955-3；活動及預約以2026年開設的館方網站為準。",
+    "sources": [
+      {
+        "title": "南薩摩市：萬世特攻和平祈念館官方網站開設公告",
+        "url": "https://www.city.minamisatsuma.lg.jp/living/oshirase/e044541.html"
+      },
+      {
+        "title": "萬世特攻和平祈念館：利用指南",
+        "url": "https://bansei-tokkou.jp/museum/"
+      },
+      {
+        "title": "鹿兒島縣：萬世特攻和平祈念館",
+        "url": "https://www.pref.kagoshima.jp/suisuinavi/18414.html"
+      }
+    ],
+    "wiki": "南さつま市立万世特攻平和祈念館",
+    "wikiResolved": "南さつま市立万世特攻平和祈念館",
+    "originalCoords": [
+      31.4373,
+      130.2951
+    ],
+    "wikiCoords": [
+      31.43722222,
+      130.29527778
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%95%E3%81%A4%E3%81%BE%E5%B8%82%E7%AB%8B%E4%B8%87%E4%B8%96%E7%89%B9%E6%94%BB%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E9%A4%A8",
+    "photo": {
+      "src": "./images/bansei.jpg",
+      "alt": "1945 年振武第七十二隊隊員歷史照片（非紀念館外觀）",
+      "caption": "1945 年振武第七十二隊隊員歷史照片（非紀念館外觀）",
+      "author": "uncredited",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:72nd_Shinbu_1945_Kamikaze.jpg",
+      "file": "File:72nd Shinbu 1945 Kamikaze.jpg",
+      "date": "1945-05-26",
+      "credit": "[1]",
+      "description": "Members of 72nd Shinbu Squadron . Three of the five are 17 years old and the other two are 18 and 19 years old. The photo was taken the day before their mission. Left to right: front row Tsutomu Hayakawa, Yukio Araki, Takamasa Senda back row Kaname Takahashi, Mitsuyoshi Takahashi. Each of these young men were corporals. At 17, Yukio Araki is the youngest known Kamikaze pilot to die in the war.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/72nd_Shinbu_1945_Kamikaze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "歷史照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%95%E3%81%A4%E3%81%BE%E5%B8%82%E7%AB%8B%E4%B8%87%E4%B8%96%E7%89%B9%E6%94%BB%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E9%A4%A8"
+  },
+  {
+    "id": "kanoya",
+    "name": "鹿屋航空基地史料館",
+    "ja": "鹿屋航空基地史料館",
+    "prefecture": "鹿兒島縣",
+    "city": "鹿屋市",
+    "region": "九州",
+    "lat": 31.38083333,
+    "lng": 130.83691667,
+    "type": "紀念館",
+    "summary": "以舊海軍航空與海上自衛隊相關資料介紹鹿屋基地的歷史，包含二戰末期特攻隊員遺影、遺書及零式艦上戰鬥機等。鹿屋市戰時有多處飛行場，紀念館與各處遺跡應分別辨識，避免將所有特攻活動混為同一地點。",
+    "period": "二戰末期鹿屋海軍航空基地",
+    "remains": "戰後史料館、航空機、文書與遺物。",
+    "access": "位於基地相關區域的公開館舍，參觀依館方及基地規定。",
+    "sources": [
+      {
+        "title": "鹿屋市：鹿屋現存戰跡與航空基地史料館（2026年更新）",
+        "url": "https://www.city.kanoya.lg.jp/kankou/bunka/bunka/bunkazai/senseki.html"
+      }
+    ],
+    "wiki": "鹿屋航空基地史料館",
+    "wikiResolved": "鹿屋航空基地史料館",
+    "originalCoords": [
+      31.3671,
+      130.8327
+    ],
+    "wikiCoords": [
+      31.38083333,
+      130.83691667
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B1%8B%E8%88%AA%E7%A9%BA%E5%9F%BA%E5%9C%B0%E5%8F%B2%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/kanoya.jpg",
+      "alt": "鹿屋航空基地史料館實景",
+      "caption": "鹿屋航空基地史料館實景",
+      "author": "ja:User:Sanjo",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Kanoya_Air_Base_Museum.JPG",
+      "file": "File:Kanoya Air Base Museum.JPG",
+      "date": "2010-01-02",
+      "credit": "Own work",
+      "description": "Kanoya Air Base Museum",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Kanoya_Air_Base_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B1%8B%E8%88%AA%E7%A9%BA%E5%9F%BA%E5%9C%B0%E5%8F%B2%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "chiran",
+    "name": "知覽特攻和平會館",
+    "ja": "知覧特攻平和会館",
+    "prefecture": "鹿兒島縣",
+    "city": "南九州市",
+    "region": "九州",
+    "lat": 31.36341667,
+    "lng": 130.43438889,
+    "type": "紀念館",
+    "summary": "位於舊知覽飛行場相關區域，展示二戰末期特攻隊員的遺書、手紙、照片與遺物。館外三角兵舍屬復原展示。閱讀個人經驗時，也應連結特攻制度及戰爭背景，不把犧牲敘事當成對作戰的讚頌。",
+    "period": "1945年沖繩戰特攻作戰",
+    "remains": "戰後紀念館、遺物；三角兵舍為復原。",
+    "access": "館內照片與文書拍攝限制以現場規定為準。",
+    "sources": [
+      {
+        "title": "知覽特攻和平會館：參觀流程與展示內容",
+        "url": "https://www.chiran-tokkou.jp/tour.html"
+      },
+      {
+        "title": "南九州市：知覽特攻和平會館",
+        "url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/rekishibunkazaika/chirantokkouheiwakaikan/734.html"
+      }
+    ],
+    "wiki": "知覧特攻平和会館",
+    "wikiResolved": "知覧特攻平和会館",
+    "originalCoords": [
+      31.3636,
+      130.4336
+    ],
+    "wikiCoords": [
+      31.36341667,
+      130.43438889
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E8%A6%A7%E7%89%B9%E6%94%BB%E5%B9%B3%E5%92%8C%E4%BC%9A%E9%A4%A8",
+    "photo": {
+      "src": "./images/chiran.jpg",
+      "alt": "知覽特攻和平會館實景",
+      "caption": "知覽特攻和平會館實景",
+      "author": "Fuji-s at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:TokkouHeiwaKaikan.jpg",
+      "file": "File:TokkouHeiwaKaikan.jpg",
+      "date": "2007-11-23",
+      "credit": "Own work",
+      "description": "Chiran Peace Museum for Kamikaze Pilots",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/TokkouHeiwaKaikan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E8%A6%A7%E7%89%B9%E6%94%BB%E5%B9%B3%E5%92%8C%E4%BC%9A%E9%A4%A8"
+  },
+  {
+    "id": "iejima-pawnshop",
+    "name": "伊江島公益質屋遺跡",
+    "ja": "公益質屋跡",
+    "prefecture": "沖繩縣",
+    "city": "伊江村",
+    "region": "沖繩",
+    "lat": 26.7196,
+    "lng": 127.8049,
+    "type": "遺構",
+    "summary": "1929年設立的村營公益典當機構，原為協助貧困居民的金融福利設施。1945年伊江島激戰使村落遭到嚴重破壞，這座混凝土建築仍留下殘壁和戰損痕跡。它呈現民用建築如何成為戰爭遺跡。",
+    "period": "1929年設立；1945年伊江島戰事",
+    "remains": "戰損混凝土建築殘骸。",
+    "access": "戶外史跡；標記為東江上75附近概略位置，請依村公所地圖尋路。",
+    "sources": [
+      {
+        "title": "伊江村官方：公益質屋跡",
+        "url": "https://www.iejima.org/document/2015011000176/"
+      }
+    ],
+    "wiki": "伊江島",
+    "wikiResolved": "伊江島",
+    "originalCoords": [
+      26.7196,
+      127.8049
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/iejima-pawnshop.jpg",
+      "alt": "伊江島公益質屋戰損遺跡",
+      "caption": "伊江島公益質屋戰損遺跡",
+      "author": "Kugel~commonswiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Municipal_Pawnshop_in_Ie_Okinawa_201910_01.JPG",
+      "file": "File:Municipal Pawnshop in Ie Okinawa 201910 01.JPG",
+      "date": "Taken on 25 October 2019",
+      "credit": "Own work",
+      "description": "Municipal Pawnshop site in Ie, Okinawa",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Municipal_Pawnshop_in_Ie_Okinawa_201910_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "tsushimamaru",
+    "name": "對馬丸紀念館",
+    "ja": "対馬丸記念館",
+    "prefecture": "沖繩縣",
+    "city": "那霸市",
+    "region": "沖繩",
+    "lat": 26.22011111,
+    "lng": 127.67280556,
+    "type": "紀念館",
+    "summary": "記錄1944年8月22日疏散船對馬丸遭美軍潛艇魚雷擊沉的事件，保存學童、家屬及生還者的記憶。館舍位於那霸，是戰後紀念場所；船難發生於鹿兒島縣惡石島附近海域，不能把紀念館位置當作沉船地。",
+    "period": "1944年8月22日",
+    "remains": "戰後紀念館、照片與證言；非沉船現場。",
+    "access": "館旁有小櫻之塔等紀念設施；休館與講話預約請查館方。",
+    "sources": [
+      {
+        "title": "對馬丸紀念會：對馬丸事件",
+        "url": "https://www.tsushimamaru.or.jp/tsushimamaru.php"
+      },
+      {
+        "title": "對馬丸紀念會：紀念館宗旨",
+        "url": "https://www.tsushimamaru.or.jp/about.php"
+      }
+    ],
+    "wiki": "対馬丸記念館",
+    "wikiResolved": "対馬丸記念館",
+    "originalCoords": [
+      26.2207,
+      127.6716
+    ],
+    "wikiCoords": [
+      26.22011111,
+      127.67280556
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC%E4%B8%B8%E8%A8%98%E5%BF%B5%E9%A4%A8",
+    "photo": {
+      "src": "./images/tsushimamaru.jpg",
+      "alt": "對馬丸紀念館實景",
+      "caption": "對馬丸紀念館實景",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Tsushima-maru_Memorial_Museum03n.jpg",
+      "file": "File:Tsushima-maru Memorial Museum03n.jpg",
+      "date": "2011-05-31",
+      "credit": "Own work",
+      "description": "Tsushima-maru Memorial Museum in Naha , Okinawa prefecture , Japan .",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tsushima-maru_Memorial_Museum03n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC%E4%B8%B8%E8%A8%98%E5%BF%B5%E9%A4%A8"
+  },
+  {
+    "id": "haebaru-hospital",
+    "name": "南風原陸軍醫院二十號壕",
+    "ja": "沖縄陸軍病院南風原壕群20号",
+    "prefecture": "沖繩縣",
+    "city": "南風原町",
+    "region": "沖繩",
+    "lat": 26.1875,
+    "lng": 127.7317,
+    "type": "遺構",
+    "summary": "位於黃金森的沖繩陸軍醫院壕群之一，姬百合學徒曾在此協助看護。二十號壕由內科用途改作外科，可見狹窄通道與手術空間的配置。這是原址地下遺構，與文化中心的醫院壕再現模型不同。",
+    "period": "1945年沖繩戰",
+    "remains": "原址醫院地下壕；部分相連壕已崩塌不可入內。",
+    "access": "須事先預約並由導覽員帶領，戴安全帽、使用手電筒；標記為黃金森壕群概略位置。",
+    "sources": [
+      {
+        "title": "南風原町：陸軍醫院南風原壕群二十號",
+        "url": "https://www.town.haebaru.lg.jp/site/kankou/2351.html"
+      },
+      {
+        "title": "南風原町：二十號壕參觀預約指南",
+        "url": "https://www.town.haebaru.lg.jp/site/kankou/2898.html"
+      }
+    ],
+    "wiki": "沖縄陸軍病院南風原壕群",
+    "wikiResolved": "沖縄陸軍病院南風原壕群",
+    "originalCoords": [
+      26.1875,
+      127.7317
+    ],
+    "coordinateNote": "依官方所列地點作概略定位；非入口導航點",
+    "photo": {
+      "src": "./images/haebaru-hospital.jpg",
+      "alt": "南風原陸軍醫院二十號壕",
+      "caption": "南風原陸軍醫院二十號壕",
+      "author": "A-gota",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Shelter_No.20_of_Okinawa_military_hospital.jpg",
+      "file": "File:Shelter No.20 of Okinawa military hospital.jpg",
+      "date": "Taken on 19 June 2004",
+      "credit": "Own work",
+      "description": "Shelter No.20 of Okinawa military hospital at Haebaru",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Shelter_No.20_of_Okinawa_military_hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "status": "需預約",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "okinawa-navy",
+    "name": "舊海軍司令部壕",
+    "ja": "旧海軍司令部壕",
+    "prefecture": "沖繩縣",
+    "city": "豐見城市",
+    "region": "沖繩",
+    "lat": 26.18611111,
+    "lng": 127.67638889,
+    "type": "遺構",
+    "summary": "1944年由日本海軍開鑿的地下司令部，於1945年沖繩戰使用。戰後遺骨收集後，1970年整修、復原部分通道公開，現可觀察司令官室等空間。它是經修復開放的戰時地下遺構，並非全段保持原貌。",
+    "period": "1944至1945年",
+    "remains": "地下司令部壕；局部經復原與整備。",
+    "access": "需購票並經階梯進入；依現場參觀路線，不能任意離開開放區。",
+    "sources": [
+      {
+        "title": "舊海軍司令部壕官方：壕的歷史與修復",
+        "url": "https://kaigungou.ocvb.or.jp/navy-headquarters/tunnel-complex-2/"
+      }
+    ],
+    "wiki": "海軍司令部壕",
+    "wikiResolved": "海軍司令部壕",
+    "originalCoords": [
+      26.1861,
+      127.6764
+    ],
+    "wikiCoords": [
+      26.18611111,
+      127.67638889
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%BB%8D%E5%8F%B8%E4%BB%A4%E9%83%A8%E5%A3%95",
+    "photo": {
+      "src": "./images/okinawa-navy.jpg",
+      "alt": "舊海軍司令部壕實景",
+      "caption": "舊海軍司令部壕實景",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Former_Japanese_Naval_Underground_Headquarters_Okinawa06s5s3104.jpg",
+      "file": "File:Former Japanese Naval Underground Headquarters Okinawa06s5s3104.jpg",
+      "date": "2010-03-21",
+      "credit": "Own work",
+      "description": "Former Japanese Naval Underground Headquaters in Naha and Tomigusuku, Okinawa prefecture , Japan.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Former_Japanese_Naval_Underground_Headquarters_Okinawa06s5s3104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%BB%8D%E5%8F%B8%E4%BB%A4%E9%83%A8%E5%A3%95"
+  },
+  {
+    "id": "himeyuri",
+    "name": "姬百合和平祈念資料館",
+    "ja": "ひめゆり平和祈念資料館",
+    "prefecture": "沖繩縣",
+    "city": "糸滿市",
+    "region": "沖繩",
+    "lat": 26.09652778,
+    "lng": 127.69069444,
+    "type": "紀念館",
+    "summary": "以姬百合學徒隊的沖繩戰經驗為核心，透過學生照片、遺物與倖存者證言，說明女學生被動員從事看護的歷史。館舍與相鄰姬百合之塔皆為戰後紀念設施；附近醫療壕的記憶，應與學徒實際經歷一同理解。",
+    "period": "1945年沖繩戰；1989年設館",
+    "remains": "戰後資料館、遺物與證言；鄰近紀念塔及壕口。",
+    "access": "館內開放與塔的參拜時段不同；拍攝遵照館方規定。",
+    "sources": [
+      {
+        "title": "姬百合和平祈念資料館官方網站",
+        "url": "https://www.himeyuri.or.jp/ja/"
+      },
+      {
+        "title": "館方：基本資訊與展示主題",
+        "url": "https://www.himeyuri.or.jp/establish/basic_info/"
+      }
+    ],
+    "wiki": "ひめゆり平和祈念資料館",
+    "wikiResolved": "ひめゆり平和祈念資料館",
+    "originalCoords": [
+      26.0965,
+      127.6907
+    ],
+    "wikiCoords": [
+      26.09652778,
+      127.69069444
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/himeyuri.jpg",
+      "alt": "姬百合和平祈念資料館實景",
+      "caption": "姬百合和平祈念資料館實景",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Himeyuri_Peace_Museum02n3104.jpg",
+      "file": "File:Himeyuri Peace Museum02n3104.jpg",
+      "date": "2010-03-21",
+      "credit": "Own work",
+      "description": "Himeyuri Peace Museum in Itoman, Okinawa prefecture , Japan.",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Himeyuri_Peace_Museum02n3104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8"
+  },
+  {
+    "id": "okinawa-peace",
+    "name": "沖繩縣和平祈念資料館",
+    "ja": "沖縄県平和祈念資料館",
+    "prefecture": "沖繩縣",
+    "city": "糸滿市",
+    "region": "沖繩",
+    "lat": 26.096447,
+    "lng": 127.725391,
+    "type": "紀念館",
+    "summary": "位於摩文仁和平祈念公園，從居民視角呈現沖繩戰，透過實物、照片和大量體驗者證言介紹戰場及戰後。現館是戰後建造的紀念設施，與園內和平之礎、各慰靈碑共同形成紀念空間，但各設施用途不同。",
+    "period": "1945年沖繩戰與戰後",
+    "remains": "戰後資料館、證言與戰時文物。",
+    "access": "館內與公園的開放規定不同，出發前確認館方公告。",
+    "sources": [
+      {
+        "title": "沖繩縣營和平祈念公園：資料館展示理念",
+        "url": "https://heiwa-irei-okinawa.jp/facility/heiwakinenshiryokan/"
+      },
+      {
+        "title": "資料館官方：利用與交通資訊",
+        "url": "https://peace-museum.okinawa.jp/annai/annai/index.html"
+      }
+    ],
+    "wiki": "沖縄県平和祈念資料館",
+    "wikiResolved": "沖縄県平和祈念資料館",
+    "originalCoords": [
+      26.0966,
+      127.7253
+    ],
+    "wikiCoords": [
+      26.096447,
+      127.725391
+    ],
+    "coordinateNote": "館舍或地景定位；Wikipedia 公開座標交叉參照，非入口導航點",
+    "coordinateSource": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+    "photo": {
+      "src": "./images/okinawa-peace.jpg",
+      "alt": "沖繩縣和平祈念資料館實景",
+      "caption": "沖繩縣和平祈念資料館實景",
+      "author": "Syohei Arai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Okinawa_prefectural_Peace_memorial_Museum-2007-06-27_2.jpg",
+      "file": "File:Okinawa prefectural Peace memorial Museum-2007-06-27 2.jpg",
+      "date": "2007-06-27",
+      "credit": "Own work",
+      "description": "Okinawa Prefectural Peace Memorial Museum ( 沖縄県平和祈念資料館 ), Itoman C , Okinawa P .",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Okinawa_prefectural_Peace_memorial_Museum-2007-06-27_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "kind": "現地照片"
+    },
+    "checked": "2026-12-05",
+    "positionReference": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8"
+  }
+]

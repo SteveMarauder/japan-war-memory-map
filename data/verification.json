@@ -1,0 +1,642 @@
+{
+  "checked": "2026-12-05",
+  "scope": "首批逐點查核資料，非全日本完整普查；非現地勘查、非學術審定",
+  "sites": 53,
+  "prefectures": 26,
+  "sourceLinks": 94,
+  "photos": 52,
+  "photoTypes": {
+    "相關地景": 2,
+    "現地照片": 44,
+    "歷史照片": 5,
+    "改裝前照片": 1,
+    "官方照片連結": 1
+  },
+  "coordinateLimit": "地景或館舍概略定位，不作入口或步道導航",
+  "sourceLinkAudit": [
+    {
+      "url": "https://www.city.nagano.nagano.jp/n150800/kanko/p002594.html",
+      "status": 200,
+      "title": "松代象山地下壕のご案内 - 長野市公式ホームページ",
+      "finalUrl": "https://www.city.nagano.nagano.jp/n150800/kanko/p002594.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/index.html",
+      "status": 200,
+      "title": "歴史と自然の資料館／朝日にいちばん近い街",
+      "finalUrl": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.yokaren-heiwa.jp/03floor_guide/index.html",
+      "status": 200,
+      "title": "フロアガイド | 予科練平和記念館",
+      "finalUrl": "https://www.yokaren-heiwa.jp/03floor_guide/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.yokaren-heiwa.jp/04guide/05qa.html",
+      "status": 200,
+      "title": "よくある質問Q＆A | 予科練平和記念館",
+      "finalUrl": "https://www.yokaren-heiwa.jp/04guide/05qa.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.kasama.lg.jp/reiki/reiki_honbun/r358RG00001370.html?id=j8",
+      "status": 200,
+      "title": "筑波海軍航空隊記念館の設置及び管理に関する条例",
+      "finalUrl": "https://www.city.kasama.lg.jp/reiki/reiki_honbun/r358RG00001370.html?id=j8",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.ibarakiguide.jp/spot.php?code=930&mode=detail",
+      "status": 200,
+      "title": "旧筑波海軍航空隊司令部庁舎&nbsp;|&nbsp;観光いばらき公式ホームページ",
+      "finalUrl": "https://www.ibarakiguide.jp/spot.php?code=930&mode=detail",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://tokyo-sensai.net/",
+      "status": 200,
+      "title": "東京大空襲・戦災資料センター",
+      "finalUrl": "https://tokyo-sensai.net/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.gotokyo.org/jp/spot/358/index.html",
+      "status": 200,
+      "title": "東京都慰霊堂／東京の観光公式サイトGO TOKYO",
+      "finalUrl": "https://www.gotokyo.org/jp/spot/358/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.showakan.go.jp/about/",
+      "status": 200,
+      "title": "昭和館について - 昭和館",
+      "finalUrl": "https://www.showakan.go.jp/about/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.showakan.go.jp/",
+      "status": 200,
+      "title": "昭和館 - 昭和館は、昭和の時代に国民が経験した戦争の記憶を継承し、またその時代の国民生活に係る歴史的 資料・情報を収集、保存、展示し、その労苦を次世代へ伝える国立の施設です。",
+      "finalUrl": "https://www.showakan.go.jp/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.meiji.ac.jp/noborito/mean/index.html",
+      "status": 200,
+      "title": "設立趣旨 | 明治大学",
+      "finalUrl": "https://www.meiji.ac.jp/noborito/mean/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.meiji.ac.jp/noborito/about/index.html",
+      "status": 200,
+      "title": "登戸研究所とは | 明治大学",
+      "finalUrl": "https://www.meiji.ac.jp/noborito/about/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/syougaigaku/page004278.html",
+      "status": 200,
+      "title": "【市指定史跡】館山海軍航空隊赤山地下壕跡 | 館山市役所",
+      "finalUrl": "https://www.city.tateyama.chiba.jp/syougaigaku/page004278.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/syougaigaku/page001892.html",
+      "status": 200,
+      "title": "【臨時休壕】「赤山地下壕跡」見学のご案内 | 館山市役所",
+      "finalUrl": "https://www.city.tateyama.chiba.jp/syougaigaku/page001892.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://nagaokasensai.net/",
+      "status": 200,
+      "title": "長岡戦災資料館",
+      "finalUrl": "https://nagaokasensai.net/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.nagaoka.niigata.jp/kurashi/cate12/sensai/moving.html",
+      "status": 200,
+      "title": "長岡戦災資料館移転整備事業",
+      "finalUrl": "https://www.city.nagaoka.niigata.jp/kurashi/cate12/sensai/moving.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://mugonkan.jp/",
+      "error": "fetch failed",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://mugonkan.jp/galleries/",
+      "error": "fetch failed",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/keiotimes/2025_8/",
+      "status": 200,
+      "title": "終戦80年・慶應義塾と戦争（日吉キャンパス編） | Keio Times | 慶應義塾",
+      "finalUrl": "https://www.keio.ac.jp/ja/keiotimes/2025_8/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/20250806-1/",
+      "status": 200,
+      "title": "【特集：戦争を語り継ぐ】阿久澤 武史：日吉台地下壕で語り継ぐこと | 特集 | 慶應義塾",
+      "finalUrl": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/20250806-1/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.joetsu.niigata.jp/soshiki/kyousei/heiwa-shisetsu.html",
+      "status": 200,
+      "title": "平和記念公園展示館 - 上越市ホームページ",
+      "finalUrl": "https://www.city.joetsu.niigata.jp/soshiki/kyousei/heiwa-shisetsu.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1011591.html",
+      "status": 200,
+      "title": "青森平和記念像 │ 青森市",
+      "finalUrl": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1011591.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1006009.html",
+      "status": 200,
+      "title": "青森市平和マップ │ 青森市",
+      "finalUrl": "https://www.city.aomori.aomori.jp/shisei/shiminkyoudou_jinken_heiwa/1006006/1006009.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.fukui.lg.jp/kankou/bunka/rekisi/p024678.html",
+      "status": 200,
+      "title": "福井市立郷土歴史博物館 展示案内",
+      "finalUrl": "https://www.city.fukui.lg.jp/kankou/bunka/rekisi/p024678.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/p004399.html",
+      "status": 200,
+      "title": "福井市立郷土歴史博物館の概要",
+      "finalUrl": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/p004399.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.hamamatsu.shizuoka.jp/c-machi/culture_art/hukkoukinen/index.html",
+      "status": 200,
+      "title": "浜松復興記念館／浜松市",
+      "finalUrl": "https://www.city.hamamatsu.shizuoka.jp/c-machi/culture_art/hukkoukinen/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/5/index.html",
+      "status": 200,
+      "title": "豊川海軍工廠平和公園／豊川市",
+      "finalUrl": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/5/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/shogaigakushu/5/11655.html",
+      "status": 200,
+      "title": "豊川海軍工廠平和公園内の施設について／豊川市",
+      "finalUrl": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/shogaigakushu/5/11655.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.mobara.chiba.jp/promotion/0000000088.html",
+      "status": 200,
+      "title": "掩体壕 | 千葉県茂原市の公式サイトへようこそ！",
+      "finalUrl": "https://www.city.mobara.chiba.jp/promotion/0000000088.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10290.html",
+      "status": 200,
+      "title": "掩体壕｜スポット・体験｜千葉県公式観光サイト ちば観光ナビ",
+      "finalUrl": "https://maruchiba.jp/spot/detail_10290.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/607662.pdf",
+      "status": 200,
+      "finalUrl": "https://www.pref.aichi.jp/uploaded/attachment/607662.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.fuchu.tokyo.jp/event/bunka/ShiraitodaiEntaigoExhibition.html",
+      "status": 200,
+      "title": "【終了しました】市史跡 旧陸軍調布飛行場 白糸台掩体壕 ＆ 百式司令部偵察機の尾翼 特別公開 東京都府中市ホームページ",
+      "finalUrl": "https://www.city.fuchu.tokyo.jp/event/bunka/ShiraitodaiEntaigoExhibition.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunka/fuchucity_siteibunkazai.html",
+      "status": 200,
+      "title": "府中市内の指定等文化財一覧 東京都府中市ホームページ",
+      "finalUrl": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunka/fuchucity_siteibunkazai.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.mod.go.jp/msdf/oominato/hokuyoukan.html",
+      "status": 403,
+      "title": "Just a moment...",
+      "finalUrl": "https://www.mod.go.jp/msdf/oominato/hokuyoukan.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/775/",
+      "status": 403,
+      "title": "Just a moment...",
+      "finalUrl": "https://whc.unesco.org/en/list/775/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.hiroshima.lg.jp/faq/atomicbomb-peace/1001613/1002380.html",
+      "status": 200,
+      "title": "広島平和記念資料館のことを教えてください。(FAQID-5804）｜広島市公式ウェブサイト",
+      "finalUrl": "https://www.city.hiroshima.lg.jp/faq/atomicbomb-peace/1001613/1002380.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://hpmmuseum.jp/",
+      "status": 200,
+      "title": "広島平和記念資料館",
+      "finalUrl": "https://hpmmuseum.jp/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.hiroshima.lg.jp/atomicbomb-peace/fukko/1021101/1026920/1026921/1020869.html",
+      "status": 200,
+      "title": "袋町小学校平和資料館（袋町国民学校）｜広島市公式ウェブサイト",
+      "finalUrl": "https://www.city.hiroshima.lg.jp/atomicbomb-peace/fukko/1021101/1026920/1026921/1020869.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.kure.lg.jp/project-story/saiyou/project-story02-finish.html",
+      "status": 200,
+      "title": "呉市海事歴史科学館（大和ミュージアム）リニューアルプロジェクト ［完成編］ - 呉市ホームページ",
+      "finalUrl": "https://www.city.kure.lg.jp/project-story/saiyou/project-story02-finish.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://nabmuseum.jp/genbaku/tenji/",
+      "status": 200,
+      "title": "常設展示室 &#8211; 長崎原爆資料館・長崎市平和会館",
+      "finalUrl": "https://nabmuseum.jp/genbaku/tenji/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://nabmuseum.jp/oshirase/exhibition/",
+      "status": 200,
+      "title": "【常設展示室 展示更新に伴う一部公開休止について】 &#8211; 長崎原爆資料館・長崎市平和会館",
+      "finalUrl": "https://nabmuseum.jp/oshirase/exhibition/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.kure.lg.jp/uploaded/attachment/111152.pdf",
+      "status": 200,
+      "finalUrl": "https://www.city.kure.lg.jp/uploaded/attachment/111152.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.nagasaki.lg.jp/nagazine/hakken07032/index1.html",
+      "status": 200,
+      "title": "�֥ʥ������ȯ����Ĺ����⤭��",
+      "finalUrl": "https://www.city.nagasaki.lg.jp/nagazine/hakken07032/index1.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.sasebo.lg.jp/keizai/kankou/nihonisan/chinjyufu_hariosousinsyo-sougou.html",
+      "status": 200,
+      "title": "国重要文化財旧佐世保無線電信所（針尾送信所）施設｜佐世保市",
+      "finalUrl": "https://www.city.sasebo.lg.jp/keizai/kankou/nihonisan/chinjyufu_hariosousinsyo-sougou.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/kengaku.html",
+      "status": 200,
+      "title": "重要文化財（建造物）旧佐世保無線電信所（針尾送信所）施設について｜佐世保市",
+      "finalUrl": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/kengaku.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.at-nagasaki.jp/spot/122",
+      "status": 200,
+      "title": "浦上教会（浦上天主堂） | スポット | 長崎市公式観光サイト「travel nagasaki」",
+      "finalUrl": "https://www.at-nagasaki.jp/spot/122",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.chiran-tokkou.jp/tour.html",
+      "status": 200,
+      "title": "知覧特攻平和会館 | 会館見学の流れ",
+      "finalUrl": "https://www.chiran-tokkou.jp/tour.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/rekishibunkazaika/chirantokkouheiwakaikan/734.html",
+      "status": 200,
+      "title": "知覧特攻平和会館／南九州市",
+      "finalUrl": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/rekishibunkazaika/chirantokkouheiwakaikan/734.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://na-nagaoka.jp/archives/21922",
+      "error": "fetch failed",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.minamisatsuma.lg.jp/living/oshirase/e044541.html",
+      "status": 200,
+      "title": "万世特攻平和祈念館のホームページを開設しました | 南さつま市",
+      "finalUrl": "https://www.city.minamisatsuma.lg.jp/living/oshirase/e044541.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://bansei-tokkou.jp/museum/",
+      "status": 200,
+      "title": "ご利用案内 | 万世特攻平和祈念館（ばんせいとっこうへいわきねんかん）",
+      "finalUrl": "https://bansei-tokkou.jp/museum/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.kanoya.lg.jp/kankou/bunka/bunka/bunkazai/senseki.html",
+      "status": 200,
+      "title": "鹿屋に残る戦跡／鹿屋市",
+      "finalUrl": "https://www.city.kanoya.lg.jp/kankou/bunka/bunka/bunkazai/senseki.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://tachiarai-heiwa.jp/info/",
+      "status": 200,
+      "title": "大刀洗平和記念館",
+      "finalUrl": "https://tachiarai-heiwa.jp/info/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.pref.kagoshima.jp/suisuinavi/18414.html",
+      "status": 200,
+      "title": "鹿児島県／万世特攻平和祈念館",
+      "finalUrl": "https://www.pref.kagoshima.jp/suisuinavi/18414.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/2/2157.html",
+      "status": 200,
+      "title": "宇佐市内の戦争遺構／宇佐市",
+      "finalUrl": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/2/2157.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://tachiarai-heiwa.jp/schedule/",
+      "status": 200,
+      "title": "大刀洗平和記念館",
+      "finalUrl": "https://tachiarai-heiwa.jp/schedule/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://fieldmuseum-usa.jp/spots/detail/7e38d85e-4052-4162-831b-37c1decc1c52",
+      "status": 200,
+      "title": "城井１号掩体壕 | 戦争遺構紹介 | 戦争遺構めぐり | 宇佐市平和ミュージアム（仮称）",
+      "finalUrl": "https://fieldmuseum-usa.jp/spots/detail/7e38d85e-4052-4162-831b-37c1decc1c52",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.kasai.hyogo.jp/site/uzurano/",
+      "status": 200,
+      "title": "鶉野飛行場跡滑走路 - 加西市ホームページ",
+      "finalUrl": "https://www.city.kasai.hyogo.jp/site/uzurano/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.sorakasai.jp/",
+      "status": 200,
+      "title": "soraかさい 鶉野飛行場跡に建つミュージアム | トップページ",
+      "finalUrl": "https://www.sorakasai.jp/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.m-hikiage-museum.jp/about-us.html",
+      "status": 200,
+      "title": "舞鶴市 引揚記念館について",
+      "finalUrl": "https://www.m-hikiage-museum.jp/about-us.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000015156.html",
+      "status": 200,
+      "title": "重要文化財を未来に引き継ぐ 赤れんが6号棟保存修理工事の進捗状況 | 舞鶴市 公式ホームページ",
+      "finalUrl": "https://www.city.maizuru.kyoto.jp/kyouiku/0000015156.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.peace-osaka.or.jp/museum/exhibition_2/",
+      "status": 200,
+      "title": "2F展示室（A・B・Cゾーン） | ピースおおさか大阪国際平和センター",
+      "finalUrl": "https://www.peace-osaka.or.jp/museum/exhibition_2/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://tachiarai-heiwa.jp/wp-content/themes/tachiarai/pdf/pamphlet/kannaimap.pdf",
+      "status": 200,
+      "finalUrl": "https://tachiarai-heiwa.jp/wp-content/themes/tachiarai/pdf/pamphlet/kannaimap.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://akarenga-park.com/about/",
+      "status": 200,
+      "title": "赤れんがパークとは | 舞鶴赤れんがパーク",
+      "finalUrl": "https://akarenga-park.com/about/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.peace-osaka.or.jp/museum/",
+      "status": 200,
+      "title": "館内案内 | ピースおおさか大阪国際平和センター",
+      "finalUrl": "https://www.peace-osaka.or.jp/museum/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://kaigungou.ocvb.or.jp/navy-headquarters/tunnel-complex-2/",
+      "status": 200,
+      "title": "壕について | ≪公式≫ 旧海軍司令部壕 (海軍壕公園)",
+      "finalUrl": "https://kaigungou.ocvb.or.jp/navy-headquarters/tunnel-complex-2/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.himeyuri.or.jp/ja/",
+      "status": 200,
+      "title": "ひめゆり平和祈念資料館",
+      "finalUrl": "https://www.himeyuri.or.jp/ja/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.himeyuri.or.jp/establish/basic_info/",
+      "status": 200,
+      "title": "基本情報 | ひめゆり平和祈念資料館",
+      "finalUrl": "https://www.himeyuri.or.jp/establish/basic_info/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://heiwa-irei-okinawa.jp/facility/heiwakinenshiryokan/",
+      "status": 200,
+      "title": "沖縄県平和祈念資料館 - 沖縄県営平和祈念公園",
+      "finalUrl": "https://heiwa-irei-okinawa.jp/facility/heiwakinenshiryokan/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://peace-museum.okinawa.jp/annai/annai/index.html",
+      "status": 200,
+      "title": "沖縄県平和祈念資料館 ご利用案内",
+      "finalUrl": "https://peace-museum.okinawa.jp/annai/annai/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.tsushimamaru.or.jp/tsushimamaru.php",
+      "status": 200,
+      "title": "対馬丸事件について｜対馬丸記念会",
+      "finalUrl": "https://www.tsushimamaru.or.jp/tsushimamaru.php",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.tsushimamaru.or.jp/about.php",
+      "status": 200,
+      "title": "対馬丸記念館について｜対馬丸記念会",
+      "finalUrl": "https://www.tsushimamaru.or.jp/about.php",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.town.haebaru.lg.jp/site/kankou/2898.html",
+      "status": 200,
+      "title": "沖縄陸軍病院南風原壕群20号 見学案内 - 南風原町魅力発信サイト - 南風原町ホームページ（生涯学習文化課）",
+      "finalUrl": "https://www.town.haebaru.lg.jp/site/kankou/2898.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.town.haebaru.lg.jp/site/kankou/2351.html",
+      "status": 200,
+      "title": "沖縄陸軍病院 南風原壕群20号 - 南風原町魅力発信サイト - 南風原町ホームページ（産業振興課）",
+      "finalUrl": "https://www.town.haebaru.lg.jp/site/kankou/2351.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://lb2.kochi-tabi.jp/search_spot_sightseeing.html?id=1139",
+      "error": "fetch failed",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.nankoku-kankou.jp/life/dtl.php?hdnKey=504",
+      "status": 200,
+      "title": "前浜掩体(えんたい)群&nbsp;：&nbsp;南国市観光協会",
+      "finalUrl": "https://www.nankoku-kankou.jp/life/dtl.php?hdnKey=504",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/jinken/keihatsu/heiwa/",
+      "status": 200,
+      "title": "高松市平和記念館（平和啓発推進事業）｜高松市",
+      "finalUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/jinken/keihatsu/heiwa/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.iejima.org/document/2015011000176/",
+      "status": 200,
+      "title": "公益質屋跡 | 伊江村公式ホームページ",
+      "finalUrl": "https://www.iejima.org/document/2015011000176/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/shi/entaigo.html",
+      "status": 200,
+      "title": "掩体壕 1基 松山市公式ホームページ PCサイト",
+      "finalUrl": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/shi/entaigo.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.saitama-peacemuseum.com/",
+      "status": 200,
+      "title": "ホーム | 埼玉県平和資料館",
+      "finalUrl": "https://www.saitama-peacemuseum.com/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.higashiyamato.lg.jp/bunkasports/museum/1006099/1006102.html",
+      "status": 200,
+      "title": "戦災建造物 東大和市指定文化財 旧日立航空機株式会社変電所｜東大和市公式ホームページ",
+      "finalUrl": "https://www.city.higashiyamato.lg.jp/bunkasports/museum/1006099/1006102.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.pref.saitama.lg.jp/a0301/heiwa/index.html",
+      "status": 200,
+      "title": "埼玉ピースミュージアム（埼玉県平和資料館） - 埼玉県",
+      "finalUrl": "https://www.pref.saitama.lg.jp/a0301/heiwa/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://shizuoka-heiwa.jp/?page_id=9",
+      "status": 200,
+      "title": "静岡・清水空襲 &#8211; 静岡平和資料センター",
+      "finalUrl": "https://shizuoka-heiwa.jp/?page_id=9",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://shizuoka-heiwa.jp/",
+      "status": 200,
+      "title": "静岡平和資料センター",
+      "finalUrl": "https://shizuoka-heiwa.jp/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.pref.aichi.jp/kenmin-soumu/chosakai/",
+      "status": 200,
+      "title": "愛知・名古屋 戦争に関する資料館",
+      "finalUrl": "https://www.pref.aichi.jp/kenmin-soumu/chosakai/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.hm-sendai.jp/sisetu/sensai/index.html",
+      "status": 200,
+      "title": "公益財団法人 仙台ひと・まち交流財団 : 戦災復興記念館",
+      "finalUrl": "https://www.hm-sendai.jp/sisetu/sensai/index.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://tuchizaki.com/",
+      "status": 200,
+      "title": "秋田市土崎みなと歴史伝承館",
+      "finalUrl": "https://tuchizaki.com/",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.odate.lg.jp/museum/virtual/2f/Hanaoka_incident",
+      "status": 200,
+      "title": "花岡ものがたり | 大館市公式サイト｜観光・市政・暮らし情報｜大館というところ。",
+      "finalUrl": "https://www.city.odate.lg.jp/museum/virtual/2f/Hanaoka_incident",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.akita.akita.jp/city/pl/pb/koho/htm/20180105/20180105/20180105p06-07.pdf",
+      "status": 200,
+      "title": "メンテナンス中",
+      "finalUrl": "https://www.city.akita.akita.jp/__maintenance__",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://www.city.himeji.lg.jp/kanko/0000006614.html",
+      "status": 200,
+      "title": "平和資料館のご利用案内 | 姫路市",
+      "finalUrl": "https://www.city.himeji.lg.jp/kanko/0000006614.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "url": "https://takamatsu-miraie.com/facility/5f.php",
+      "error": "fetch failed",
+      "checked": "2026-12-05"
+    }
+  ]
+}

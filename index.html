@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#183b37">
+  <title>和平的座標｜日本二戰歷史地景</title>
+  <meta name="description" content="從全日本地圖探索二戰遺構、戰爭資料館與紀念地。附實景照片、官方史料、現存狀態及參訪資訊，理解戰爭，記住和平。">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./vendor/leaflet.css"><link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/leaflet.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#places">跳到地點清單</a>
+<header class="header">
+ <a href="./" class="brand" aria-label="和平的座標首頁"><span class="brand-icon" aria-hidden="true">✳</span><span><strong>和平的座標</strong><small>JAPAN · LANDSCAPES OF MEMORY</small></span></a>
+ <nav aria-label="主要導覽"><button class="nav active" id="explore">地圖探索</button><button class="nav" id="saved">我的收藏 <span id="saved-count">0</span></button><button class="nav" data-about>關於與史料</button></nav>
+ <div class="edition">日本二戰歷史地景<span>繁體中文 · 查核版</span></div>
+</header>
+<main>
+ <aside class="sidebar" aria-label="地點探索與篩選">
+  <div class="intro"><div class="eyebrow">READ THE LANDSCAPE. REMEMBER THE PAST.</div><h1>戰爭的痕跡，<br>和平的座標。</h1><p>沿著日本的地景，讀懂被留下的歷史。<br>從一處遺跡，走近一段真實的記憶。</p><div class="collection-note"><span class="small-line"></span><span id="inventory-label">載入查核地點中</span><button data-about aria-label="查看收錄範圍">收錄說明</button></div></div>
+  <div class="filters"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="搜尋地點、城市或歷史關鍵字" aria-label="搜尋地點、城市或歷史關鍵字"><kbd>/</kbd></label>
+  <div class="filter-row"><label><span class="sr-only">選擇地區</span><select id="region"><option value="">全日本地區</option></select></label><label><span class="sr-only">選擇主題</span><select id="theme"><option value="">所有歷史主題</option><option>原爆與空襲</option><option>地下壕與防禦</option><option>軍需與動員</option><option>戰後記憶</option></select></label></div>
+  <div class="type-filters" role="group" aria-label="地景類型"><button class="chip active" data-type="">全部</button><button class="chip" data-type="遺構"><i class="dot ruins"></i>戰爭遺構</button><button class="chip" data-type="紀念館"><i class="dot museum"></i>資料館</button><button class="chip" data-type="紀念地"><i class="dot memory"></i>紀念地</button></div></div>
+  <div class="results-heading"><strong id="results-count" role="status" aria-live="polite">地點載入中</strong><button id="clear-filters" hidden>清除篩選</button><span id="sort-label">由北至南</span></div>
+  <div id="places" class="place-list" tabindex="-1"><p class="loading">正在整理歷史的座標…</p></div>
+  <footer class="sidebar-footer"><span>以史料為依據，讓記憶有跡可循。</span><button data-about>查核方法與照片授權</button></footer>
+ </aside>
+ <section class="map-stage" aria-label="日本歷史地景互動地圖">
+  <div id="map" role="application" aria-label="日本地圖，可使用方向鍵平移、加減鍵縮放；亦可用左側清單選取地點。"></div>
+  <div class="map-top"><div class="map-caption"><span class="map-caption-icon">⌖</span><div><strong id="map-title">日本全景</strong><span>點選座標，展開一段歷史</span></div></div><button id="reset-map" class="map-button" title="回到日本全景"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M8 8h8v8H8z"/></svg><span>日本全景</span></button></div>
+  <div class="ocean-label" aria-hidden="true">THE PACIFIC OCEAN <span>太 平 洋</span></div>
+  <div class="map-tools"><button id="zoom-in" aria-label="放大地圖">+</button><button id="zoom-out" aria-label="縮小地圖">−</button><span></span><button id="street" aria-label="切換街道地圖" aria-pressed="false" title="切換街道地圖"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></svg></button></div>
+  <div class="map-bottom"><div class="legend"><span><i class="dot ruins"></i>戰爭遺構</span><span><i class="dot museum"></i>資料館</span><span><i class="dot memory"></i>紀念地</span></div><button id="mobile-list" class="mobile-list">查看地點清單</button><div class="map-hint">滾輪縮放 · 拖曳地圖 · 點選數字展開群集</div></div>
+  <button class="featured" id="featured" hidden><img alt="原爆圓頂館實景" id="featured-image"><span><small>從這裡開始閱讀</small><strong>原爆圓頂館</strong><em>廣島 · 一座被留下的見證</em></span><span class="featured-mark" aria-hidden="true">＋</span></button>
+  <article id="detail" class="detail" aria-label="地點詳細資料" hidden></article>
+ </section>
+</main>
+<dialog id="about"><div class="dialog-header"><span class="eyebrow">ABOUT THE ATLAS</span><button id="close-about" class="close" aria-label="關閉收錄說明">×</button></div><div class="dialog-body"><h2>記憶需要座標，<br>歷史需要依據。</h2><p class="lead">這是一份以現存地景為入口的日本二戰歷史導覽，將遺構、資料展示與戰後追悼分開辨識。</p><div id="about-stats" class="about-stats"></div><h3>收錄範圍</h3><p>目前為第一批逐點查核的公開資料，<strong>並非全日本戰爭遺跡的完整普查</strong>。範圍以日本現行行政區內、與 1931–1945 年亞洲太平洋戰爭及二戰有直接關聯的現存遺構、展示館與戰後紀念地為主；較早興建而在戰時持續使用的設施，會註明其年代。</p><p>「現存」不等於「可自由進入」。地下壕、墓地及軍事相關用地可能需要預約、限制入內或臨時關閉。資料館通常為戰後設置，重建、移築、殘存構件亦會分別說明。</p><h3>如何查核</h3><ol><li>歷史關聯與保存狀態：優先採用地方政府、文化財機關、UNESCO 與設施管理者公布的資料，每點附原始連結。</li><li>照片：採用 Wikimedia Commons 明示可再利用授權的影像，保留作者、來源與授權。照片年代不同於史料查核日期；歷史照片及相關地景會在圖說中註明。</li><li>座標：以公開地理資料交叉比對館舍或遺構位置。地圖是導覽定位，概略座標會明示，不作為入口、步道或安全通行指引。</li><li>資料檢視日期為 <time>2026-12-05</time>。這是線上文獻核對，並非現地勘查或學術審定；開放情形仍以管理單位最新公告為準。</li></ol><h3>理解戰爭的不同面向</h3><p>收錄平民受災、軍事與工業設施、動員及強制勞動、沖繩戰與戰後追悼。館方展示的觀點不等於本網站對全部歷史爭議的裁定；不以軍事技術或特攻敘事美化戰爭，也不以單一國家的受害記憶取代對侵略及加害的理解。</p><h3>為什麼無法宣稱「收錄所有」</h3><p>日本並無定義一致、涵蓋所有現存戰爭遺跡的即時全國名錄。地方調查的範圍與保存狀態各不相同。可延伸閱讀 <a href="https://www.jstage.jst.go.jp/article/jila/85/5/85_521/_article/-char/ja/" target="_blank" rel="noopener">《日本戰爭遺跡的現況與課題》</a>，及 <a href="https://www.pref.aichi.jp/press-release/sensouiseki-houkoku.html" target="_blank" rel="noopener">愛知縣戰爭遺跡調查報告</a>。本網站不將未核對的名單混入已查核地點。</p><div class="download-row"><button id="download">下載地點資料 CSV</button><a href="./data/sites.json" target="_blank">檢視完整 JSON</a></div><details><summary>照片與地圖授權明細</summary><div id="credits"></div><p>地形底圖：Natural Earth，公共領域。街道圖：© OpenStreetMap contributors，ODbL。地圖程式：Leaflet 1.9.4，BSD-2-Clause。文字為依據來源自行整理；照片授權各別列示。為適應版面，照片以 CSS 裁切顯示。</p></details><p class="correction">如發現錯誤，請透過 <a href="https://github.com/SteveMarauder/japan-war-memory-map/issues" target="_blank" rel="noopener">GitHub Issues</a> 提供地點名稱與可供核對的來源。</p></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><div class="no-js">互動地圖需要啟用 JavaScript。你仍可下載 <a href="./data/sites.json">完整地點資料</a>。</div></noscript>
+</body></html>
