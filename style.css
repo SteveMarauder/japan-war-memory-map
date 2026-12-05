@@ -9,4 +9,5 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .card-photo{position:relative;display:block;flex-shrink:0}.card-photo small{position:absolute;left:0;right:0;bottom:0;background:#183b37da;color:#fff;font-size:10px;line-height:1.7;text-align:center;border-radius:0 0 3px 3px}.card-photo img{display:block}.photo-kind{position:absolute;bottom:12px;left:15px;color:#fff;background:#183b37d9;border-radius:3px;padding:3px 8px;font-size:12px}.official-photo{position:absolute;bottom:12px;right:15px;background:#fff;color:#214b42;padding:6px 10px;border-radius:4px;font-size:12px;text-decoration:none}
+@media(max-width:800px){.header .brand{min-width:132px;width:144px;flex-shrink:0}.header .brand small{font-size:6.5px;letter-spacing:.03em;white-space:nowrap}.header .brand strong{font-size:16px;white-space:nowrap}.header nav{gap:11px}.header .nav{white-space:nowrap;font-size:12px}.sidebar .intro{padding:12px 20px}.sidebar .intro .eyebrow,.sidebar .sidebar-footer{display:none}.sidebar .intro h1{font-size:21px;line-height:1.5}.card-photo small{font-size:11px}}
 
